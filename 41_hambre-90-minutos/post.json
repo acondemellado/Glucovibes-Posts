@@ -89,5 +89,8 @@
     "hashtags": "#SaludMetabólica #Glucosa #Saciedad #HealthTech"
   },
   "nota_revision": "Curva de la newsletter del 25-may-2025 (imagen de 684 px, algo suave al ampliar). No se usa la gráfica del estudio de alcohol de la newsletter (figura de un artículo de terceros). Sin cifras: la newsletter no las da en el texto.",
-  "estado": "revisar"
+  "estado": "revisar",
+  "buffer": {
+    "instagram_post_id": "6b0d5ce56192a8b7461d9219"
+  }
 }

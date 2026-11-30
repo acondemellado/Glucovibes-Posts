@@ -84,5 +84,8 @@
     "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
   },
   "nota_revision": "Las cifras (+69 y +20 mg/dl) están rotuladas en la imagen de la newsletter, no en su texto. La imagen original es una captura de un post de Instagram: se recortaron las dos gráficas y se tapó una decoración roja de la esquina; la primera conserva un leve degradado gris arriba. Fuente: newsletter del 30-jun-2024.",
-  "estado": "revisar"
+  "estado": "revisar",
+  "buffer": {
+    "instagram_post_id": "6b0d5ce4d37dfcbb4a1c1724"
+  }
 }
