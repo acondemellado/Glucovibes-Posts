@@ -568,7 +568,8 @@
       ],
       "carpeta": "38_predecir-curva-sin-sensor",
       "estado": "revisar",
-      "nota": "Solo la parte de la funcionalidad; sin la promo del Plan Dúo."
+      "nota": "Solo la parte de la funcionalidad; sin la promo del Plan Dúo.",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-01-19",
@@ -580,7 +581,8 @@
         "f6cfd77bf4"
       ],
       "carpeta": "39_minuto-escaleras-42",
-      "estado": "revisar"
+      "estado": "revisar",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-01-21",
@@ -607,7 +609,8 @@
       ],
       "carpeta": "40_tortitas-vs-chocolate",
       "estado": "revisar",
-      "nota": "Sustituye a «Qué comer antes de entrenar»: su fuente (3ed0f05e83) solo enlaza a la app, sin contenido."
+      "nota": "Sustituye a «Qué comer antes de entrenar»: su fuente (3ed0f05e83) solo enlaza a la app, sin contenido.",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-01-26",
@@ -620,7 +623,8 @@
       ],
       "carpeta": "41_hambre-90-minutos",
       "estado": "revisar",
-      "nota": "Sustituye a «Restricción calórica»: su fuente (dab6c7f3a9) solo enlaza a la app, sin contenido."
+      "nota": "Sustituye a «Restricción calórica»: su fuente (dab6c7f3a9) solo enlaza a la app, sin contenido.",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-01-28",
@@ -633,7 +637,8 @@
       ],
       "carpeta": "42_estres-y-glucosa",
       "estado": "revisar",
-      "nota": "Mismo tema; la fuente a356e02167 solo enlazaba a la app. Se usa la newsletter 501c6cbe1f, con curva real."
+      "nota": "Mismo tema; la fuente a356e02167 solo enlazaba a la app. Se usa la newsletter 501c6cbe1f, con curva real.",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-01-30",
@@ -645,7 +650,8 @@
         "5ea3bc3357"
       ],
       "carpeta": "43_10-mandamientos",
-      "estado": "revisar"
+      "estado": "revisar",
+      "aviso_thread": "1a22c3e9a02877ab"
     },
     {
       "fecha": "2027-02-02",
