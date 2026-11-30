@@ -1,0 +1,93 @@
+{
+  "id": "41_hambre-90-minutos",
+  "tema": "¿Hambre 90 minutos después de comer? Hipoglucemia reactiva",
+  "pilar": 2,
+  "fuente": [
+    "b08f45bb78"
+  ],
+  "fecha_sugerida": "2027-01-26 (martes) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Mito o dato",
+      "titulo": "¿Hambre a los 90 minutos de comer?",
+      "titulo_rojo": "No es falta de voluntad.",
+      "subtitulo": "Mira lo que hace la curva."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "La comida",
+      "titulo_rojo": "de una Viber",
+      "src": "curva.png",
+      "ancho": 760,
+      "nota": "Macarrones con tomate y pan blanco (primer pico). En negro, por debajo del nivel previo. La respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué",
+      "titulo_rojo": "ocurre",
+      "items": [
+        {
+          "ico": "⬆️",
+          "titulo": "Sube muy rápido",
+          "texto": "Hidrato de absorción rápida, solo."
+        },
+        {
+          "ico": "💉",
+          "titulo": "Mucha insulina",
+          "texto": "Para retirar tanta glucosa en tan poco tiempo."
+        },
+        {
+          "ico": "⬇️",
+          "titulo": "Cae por debajo",
+          "texto": "Del nivel de antes de comer: hipoglucemia reactiva."
+        },
+        {
+          "ico": "🍪",
+          "titulo": "Y vuelve el hambre",
+          "texto": "Sueño, cansancio, ansiedad… y otro pico."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo",
+      "titulo_rojo": "evitarlo",
+      "items": [
+        {
+          "ico": "🍽️",
+          "titulo": "Nada de platos solo de hidrato",
+          "texto": "Equilibra con proteína y grasa saludable."
+        },
+        {
+          "ico": "🥦",
+          "titulo": "Fibra en cada comida",
+          "texto": "Verduras, semillas, integrales, almidón resistente."
+        },
+        {
+          "ico": "🍷",
+          "titulo": "Ojo con el alcohol",
+          "texto": "Hace la caída posterior más intensa."
+        }
+      ],
+      "nota": "Guárdalo para tu próxima comida."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Una comida completa",
+      "titulo_rojo": "sacia más que dos rápidas.",
+      "cta": "Envíaselo a quien siempre tiene hambre",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🍝 ¿Hambre 90 minutos después de comer? No es falta de voluntad.\n\nUna Viber comió macarrones con tomate y pan blanco. Su glucosa subió muy rápido y, por la cantidad de insulina, bajó igual de rápido… hasta quedar por debajo del nivel de antes de comer.\n\nEso es una hipoglucemia reactiva: sueño, cansancio, ansiedad y ganas de comer otra vez. Y vino otro picoteo de hidrato simple, y otro pico.\n\n✅ Cómo evitarlo:\n🍽️ Nada de platos solo de hidrato: añade proteína y grasa saludable.\n🥦 Fibra en cada comida: verduras, semillas, integrales.\n🍷 Ojo con el alcohol: hace la caída más intensa.\n\nCurva real; la respuesta varía entre personas.\n\n📩 Envíaselo a quien siempre tiene hambre a media tarde.",
+    "hashtags": "#hipoglucemia #glucosa #hambre #saciedad #saludmetabolica #nutriciondeprecision #habitossaludables #glucovibes"
+  },
+  "linkedin": {
+    "texto": "Comer y tener hambre otra vez al cabo de 90 minutos no siempre es cuestión de voluntad.\n\nEn la curva de una persona que usa Glucovibes, unos macarrones con tomate y pan blanco provocaron una subida muy rápida. Para retirar tanta glucosa, el cuerpo liberó mucha insulina y la glucosa cayó por debajo del nivel previo: una hipoglucemia reactiva, con sueño, cansancio y ganas de volver a comer.\n\nEquilibrar el plato con proteína, grasa saludable y fibra suele evitar ese efecto rebote.\n\n¿Lo has notado alguna vez después de comer?",
+    "hashtags": "#SaludMetabólica #Glucosa #Saciedad #HealthTech"
+  },
+  "nota_revision": "Curva de la newsletter del 25-may-2025 (imagen de 684 px, algo suave al ampliar). No se usa la gráfica del estudio de alcohol de la newsletter (figura de un artículo de terceros). Sin cifras: la newsletter no las da en el texto.",
+  "estado": "revisar"
+}

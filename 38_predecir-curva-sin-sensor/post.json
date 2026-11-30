@@ -1,0 +1,101 @@
+{
+  "id": "38_predecir-curva-sin-sensor",
+  "tema": "Predecir tu curva de glucosa sin sensor: novedad de la app",
+  "pilar": 6,
+  "fuente": [
+    "91b9634673"
+  ],
+  "fecha_sugerida": "2027-01-16 (sábado) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Glucovibes por dentro",
+      "titulo": "¿Y si supieras tu curva",
+      "titulo_rojo": "antes de comer?",
+      "subtitulo": "Ahora la app la predice. Sin sensor."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Así",
+      "titulo_rojo": "funciona",
+      "items": [
+        {
+          "ico": "🗣️",
+          "titulo": "Le cuentas lo que has comido",
+          "texto": "Hablando al móvil, como se lo dirías a alguien."
+        },
+        {
+          "ico": "📈",
+          "titulo": "La app predice tu curva",
+          "texto": "Cómo puede responder tu glucosa a esa comida."
+        },
+        {
+          "ico": "🧭",
+          "titulo": "Decides con datos",
+          "texto": "Ves qué platos te sientan mejor y ajustas."
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Detrás hay",
+      "titulo_rojo": "investigación",
+      "items": [
+        {
+          "etq": "Investigando",
+          "valor": "6",
+          "unidad": "meses",
+          "det": "en esta línea de trabajo",
+          "nivel": "buena"
+        },
+        {
+          "etq": "Sensor necesario",
+          "valor": "0",
+          "unidad": "",
+          "det": "para la predicción",
+          "nivel": "buena"
+        }
+      ],
+      "nota": "Incluido en la membresía de la app Glucovibes."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Para",
+      "titulo_rojo": "recordar",
+      "items": [
+        {
+          "ico": "✅",
+          "titulo": "Predicción",
+          "texto": "Una estimación para orientarte en el día a día."
+        },
+        {
+          "ico": "🩸",
+          "titulo": "Medición",
+          "texto": "Tu respuesta real la enseña el sensor."
+        },
+        {
+          "ico": "🔁",
+          "titulo": "Lo mejor",
+          "texto": "Combinar ambas: medir, aprender y predecir."
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Hacemos visible",
+      "titulo_rojo": "lo invisible.",
+      "cta": "Pruébalo en la app",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "📈 ¿Y si supieras cómo va a responder tu glucosa antes de comer?\n\nAhora la app Glucovibes predice tu curva después de cada comida. Sin sensor.\n\n🗣️ Le dices al móvil lo que has comido.\n📈 La app predice tu curva.\n🧭 Tú decides con datos qué platos te sientan mejor.\n\nDetrás hay 6 meses de investigación, y ya está incluido en la membresía.\n\nEs una predicción para orientarte: tu respuesta real la enseña el sensor. Lo mejor es combinarlas.\n\n📩 Envíaselo a quien siempre pregunta «¿y esto me sube la glucosa?».",
+    "hashtags": "#glucovibes #glucosa #saludmetabolica #nutriciondeprecision #inteligenciaartificial #app #habitossaludables #bienestar"
+  },
+  "linkedin": {
+    "texto": "En Glucovibes llevamos 6 meses trabajando en una línea de investigación concreta: predecir la curva de glucosa de una persona después de cada comida sin necesidad de sensor.\n\nYa está disponible en la app: le cuentas al móvil lo que has comido y te devuelve la predicción de tu curva.\n\nNo sustituye a la medición: el sensor sigue enseñando la respuesta real. Pero permite orientarse en el día a día y decidir con datos.\n\n¿Qué te gustaría predecir antes de comer?",
+    "hashtags": "#HealthTech #SaludMetabólica #Glucosa #IA #NutriciónDePrecisión"
+  },
+  "nota_revision": "Fuente: newsletter del 14-dic-2025; solo la funcionalidad, sin el Plan Dúo ni la promo. Sin imagen de la app: las de la newsletter son de baja resolución (601 px) y muestran el plan nutricional, no la predicción. La frase «tu respuesta real la enseña el sensor» no está en la fuente: confirma que te encaja. Sin oferta.",
+  "estado": "revisar"
+}

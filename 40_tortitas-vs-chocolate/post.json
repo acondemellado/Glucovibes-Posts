@@ -1,0 +1,88 @@
+{
+  "id": "40_tortitas-vs-chocolate",
+  "tema": "Picoteo: 4 tortitas de arroz vs 2 tortitas con chocolate negro",
+  "pilar": 5,
+  "fuente": [
+    "3703782046"
+  ],
+  "fecha_sugerida": "2027-01-23 (sábado) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Cómo afecta",
+      "titulo": "4 tortitas de arroz",
+      "titulo_rojo": "o 2 con chocolate.",
+      "subtitulo": "¿Cuál sube más tu glucosa?"
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Mismo picoteo,",
+      "titulo_rojo": "otra curva",
+      "src": "curvas.png",
+      "ancho": 920,
+      "nota": "Curvas reales de un Viber en días similares. La respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Por qué",
+      "titulo_rojo": "tanta diferencia?",
+      "items": [
+        {
+          "ico": "🍫",
+          "titulo": "La grasa frena",
+          "texto": "El chocolate negro hace más lenta la absorción del hidrato."
+        },
+        {
+          "ico": "✂️",
+          "titulo": "La mitad de hidrato refinado",
+          "texto": "15 g de tortitas en vez de 30 g."
+        },
+        {
+          "ico": "😌",
+          "titulo": "Más saciedad",
+          "texto": "Sin bajón brusco, el hambre tarda más en volver."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Para tu",
+      "titulo_rojo": "próximo picoteo",
+      "items": [
+        {
+          "ico": "🔢",
+          "titulo": "No todo es contar calorías",
+          "texto": "Lo «bajo en calorías» puede saciarte menos."
+        },
+        {
+          "ico": "🥜",
+          "titulo": "Completa el hidrato",
+          "texto": "Con grasa saludable o proteína: chocolate negro, pavo, jamón cocido."
+        },
+        {
+          "ico": "🚶",
+          "titulo": "Muévete después",
+          "texto": "Ayuda a evitar subidas y bajadas bruscas."
+        }
+      ],
+      "nota": "Guárdalo para tu próxima merienda."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Menos tortita,",
+      "titulo_rojo": "más curva estable.",
+      "cta": "Guárdalo 📌",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🍘 4 tortitas de arroz o 2 tortitas con chocolate negro. ¿Cuál sube más tu glucosa?\n\nUn Viber lo probó en días similares:\n\n🔴 4 tortitas de arroz (30 g): subida de +69 mg/dl.\n🟢 2 tortitas (15 g) + 2 onzas de chocolate negro 85 % (20 g): subida de +20 mg/dl.\n\n¿Por qué? La grasa del chocolate hace más lenta la absorción, entra la mitad de hidrato refinado y, sin bajón brusco, el hambre tarda más en volver.\n\n💡 Para tu próximo picoteo: no todo es contar calorías. Completa el hidrato con grasa saludable o proteína, y si puedes, muévete después.\n\nCurvas reales; la respuesta varía entre personas.\n\nGuárdalo para tu próxima merienda 📌",
+    "hashtags": "#comoafecta #glucosa #picoteo #merienda #saludmetabolica #nutriciondeprecision #habitossaludables #glucovibes"
+  },
+  "linkedin": {
+    "texto": "Las tortitas de arroz son un clásico del picoteo «ligero». Pero ligero no siempre es estable.\n\nUna persona que usa Glucovibes comparó en días similares 4 tortitas de arroz (30 g) frente a 2 tortitas (15 g) con 2 onzas de chocolate negro 85 % (20 g). Subida de glucosa: +69 mg/dl frente a +20 mg/dl.\n\nLa grasa ralentiza la absorción del hidrato, y entra la mitad de hidrato refinado. Resultado: menos pico y más saciedad.\n\n¿Cuál es tu picoteo de media tarde?",
+    "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "Las cifras (+69 y +20 mg/dl) están rotuladas en la imagen de la newsletter, no en su texto. La imagen original es una captura de un post de Instagram: se recortaron las dos gráficas y se tapó una decoración roja de la esquina; la primera conserva un leve degradado gris arriba. Fuente: newsletter del 30-jun-2024.",
+  "estado": "revisar"
+}

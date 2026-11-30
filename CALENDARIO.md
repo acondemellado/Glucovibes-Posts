@@ -45,10 +45,16 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2027-01-16 | sábado | 6 | Predecir tu curva de glucosa sin sensor: novedad de la app | pendiente |
 | 2027-01-19 | martes | 2 | ¿Un minuto de escaleras baja tu glucosa un 42 %? No en tu cena | pendiente |
 | 2027-01-21 | jueves | 3 | Los carbohidratos: ni buenos ni malos, depende de cuáles y cuándo | revisar |
-| 2027-01-23 | sábado | 5 | Qué comer antes de entrenar para rendir sin bajón | pendiente |
-| 2027-01-26 | martes | 2 | ¿Comer menos alarga la vida? Lo que dicen los datos sobre la restricción calórica | pendiente |
+| 2027-01-23 | sábado | 5 | Cómo afecta: 4 tortitas de arroz vs 2 tortitas con chocolate negro (+69 vs +20 mg/dl) | pendiente |
+| 2027-01-26 | martes | 2 | ¿Hambre 90 minutos después de comer? Hipoglucemia reactiva | pendiente |
 | 2027-01-28 | jueves | 3 | Estrés y glucosa: qué pasa dentro cuando te tensas | pendiente |
 | 2027-01-30 | sábado | 6 | Los 10 mandamientos de Glucovibes para cuidar tu glucosa | pendiente |
 | 2027-02-02 | martes | 2 | 100 kcal no son 100 kcal: proteína vs grasa | pendiente |
 | 2027-02-04 | jueves | 3 | Índice de saciedad: alimentos que te quitan el hambre de verdad | pendiente |
 | 2027-02-06 | sábado | 5 | Smoothie: triturado solo vs con toppings (fibra, proteína, grasa) | pendiente |
+| 2027-02-09 | martes | 1 | Plátano: la misma fruta en más de 30 personas, respuestas muy distintas | pendiente |
+| 2027-02-11 | jueves | 4 | ¿Un GlucoScore bajo es siempre malo? Análisis de un caso real | pendiente |
+| 2027-02-13 | sábado | 5 | Comer fuera de casa: 5 trucos cuando no eliges el menú | pendiente |
+| 2027-02-16 | martes | 2 | ¿Refresco light o normal? Lo que dicen los datos sobre los edulcorantes | pendiente |
+| 2027-02-18 | jueves | 3 | Menopausia y glucosa: guía sencilla para entender los cambios | pendiente |
+| 2027-02-20 | sábado | 6 | Snacks de movimiento: pequeñas dosis de actividad a lo largo del día | pendiente |

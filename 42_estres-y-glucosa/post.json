@@ -1,0 +1,98 @@
+{
+  "id": "42_estres-y-glucosa",
+  "tema": "Estrés y glucosa: qué pasa dentro cuando te tensas",
+  "pilar": 3,
+  "fuente": [
+    "501c6cbe1f"
+  ],
+  "fecha_sugerida": "2027-01-28 (jueves) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Aprende tu metabolismo",
+      "titulo": "Su glucosa se disparó",
+      "titulo_rojo": "sin comer nada.",
+      "subtitulo": "Así responde tu cuerpo al estrés."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Un momento tenso",
+      "titulo_rojo": "en el trabajo",
+      "src": "curva.png",
+      "ancho": 720,
+      "nota": "Curva real de un Viber: algo más de 2 horas sin comida ni bebida. La respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué pasa",
+      "titulo_rojo": "dentro",
+      "items": [
+        {
+          "ico": "🦁",
+          "titulo": "Modo lucha o huida",
+          "texto": "Tu cuerpo se prepara para actuar."
+        },
+        {
+          "ico": "🧬",
+          "titulo": "Cortisol y adrenalina",
+          "texto": "Las hormonas del estrés suben."
+        },
+        {
+          "ico": "🍬",
+          "titulo": "El hígado libera glucosa",
+          "texto": "Energía rápida para músculo y cerebro."
+        },
+        {
+          "ico": "🔄",
+          "titulo": "Si se alarga",
+          "texto": "El estrés crónico dificulta regular la insulina."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Ideas para",
+      "titulo_rojo": "bajar revoluciones",
+      "items": [
+        {
+          "ico": "🧘",
+          "titulo": "Respira",
+          "texto": "Unos minutos al día de respiración consciente."
+        },
+        {
+          "ico": "🏃",
+          "titulo": "Muévete",
+          "texto": "El ejercicio baja el estrés y mejora la insulina."
+        },
+        {
+          "ico": "🛌",
+          "titulo": "Duerme",
+          "texto": "Dormir mal sube el estrés y empeora tu glucosa."
+        },
+        {
+          "ico": "🗣️",
+          "titulo": "Habla con alguien",
+          "texto": "A veces basta con soltarlo."
+        }
+      ],
+      "nota": "Si el estrés te supera, coméntalo con un profesional."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "¿Qué situación",
+      "titulo_rojo": "te sube a ti?",
+      "cta": "Cuéntanoslo en comentarios 👇",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "😫 Su glucosa se disparó sin comer nada.\n\nUn Viber pasó algo más de 2 horas sin comer ni beber en un momento importante de su trabajo. Y aun así, su glucosa subió con fuerza.\n\n🦁 Ante el estrés, el cuerpo entra en modo lucha o huida.\n🧬 Suben el cortisol y la adrenalina.\n🍬 El hígado libera glucosa: energía rápida para músculo y cerebro.\n\nPuntual, es útil. Si se alarga, el estrés crónico dificulta regular la insulina.\n\n💡 Ideas para bajar revoluciones: respira unos minutos, muévete, duerme bien y habla con alguien.\n\nCurva real; la respuesta varía entre personas.\n\n¿Qué situación te sube a ti: una reunión, conducir, una mala noticia? 👇",
+    "hashtags": "#estres #glucosa #cortisol #saludmetabolica #bienestar #habitossaludables #nutriciondeprecision #glucovibes"
+  },
+  "linkedin": {
+    "texto": "La glucosa no solo sube al comer.\n\nUna persona que usa Glucovibes registró una subida clara de glucosa en un momento importante de su trabajo, sin comer ni beber nada durante algo más de 2 horas.\n\nAnte el estrés, el cuerpo activa la respuesta de lucha o huida: cortisol y adrenalina, y el hígado libera glucosa para tener energía rápida. Puntualmente es útil; mantenido en el tiempo, dificulta la regulación de la insulina.\n\n¿En qué situaciones del trabajo notas más el estrés?",
+    "hashtags": "#SaludMetabólica #Estrés #Glucosa #Bienestar #HealthTech"
+  },
+  "nota_revision": "Sustituye a la fuente a356e02167 (solo enlazaba a la app, sin contenido). Curva de la newsletter del 7-abr-2024, imagen pequeña (507 px): revisa que se vea nítida. Sin cifras en el texto porque la newsletter no las da.",
+  "estado": "revisar"
+}

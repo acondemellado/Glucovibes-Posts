@@ -1,0 +1,125 @@
+{
+  "id": "39_minuto-escaleras-42",
+  "tema": "¿Un minuto de escaleras baja tu glucosa un 42 %? No en tu cena",
+  "pilar": 2,
+  "fuente": [
+    "f6cfd77bf4"
+  ],
+  "fecha_sugerida": "2027-01-19 (martes) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Mito o dato",
+      "titulo": "¿Un minuto de escaleras baja tu glucosa un 42 %?",
+      "titulo_rojo": "No en tu cena.",
+      "subtitulo": "Lo que no cuenta el titular."
+    },
+    {
+      "tipo": "imagen",
+      "src": "titular.png",
+      "ancho": 780,
+      "nota": "Esquema ilustrativo. Izquierda: datos del estudio a los 60 min. Derecha: estimación Glucovibes, no medida."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Por qué no es",
+      "titulo_rojo": "tu cena",
+      "items": [
+        {
+          "ico": "🥤",
+          "titulo": "Bebida de glucosa",
+          "texto": "Unos 75 g de golpe. Nadie cena eso."
+        },
+        {
+          "ico": "⚡",
+          "titulo": "Entra en minutos",
+          "texto": "Justo cuando el músculo recién activado más capta."
+        },
+        {
+          "ico": "🍽️",
+          "titulo": "Tu cena entra despacio",
+          "texto": "Proteína, grasa y fibra frenan la subida."
+        },
+        {
+          "ico": "⏱️",
+          "titulo": "Un solo momento",
+          "texto": "El 42 % es a los 60 min, no toda la curva."
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Lo que",
+      "titulo_rojo": "esperamos",
+      "items": [
+        {
+          "etq": "1 min de escaleras en una cena real",
+          "valor": "3-8",
+          "unidad": "mg/dl",
+          "det": "menos de subida, un 10-20 % (estimación)",
+          "nivel": "mala"
+        },
+        {
+          "etq": "Casos en los que aplanar la curva pide",
+          "valor": "+80%",
+          "unidad": "",
+          "det": "unos 30 min de actividad suave",
+          "nivel": "buena"
+        }
+      ],
+      "nota": "Estimación orientativa de Glucovibes y registros de la app."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Lo que sí",
+      "titulo_rojo": "funciona",
+      "src": "curvas.png",
+      "ancho": 740,
+      "nota": "Curvas reales de una Viber, mismo desayuno dos días. La respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Antes de compartir",
+      "titulo_rojo": "un dato milagro",
+      "items": [
+        {
+          "ico": "🍽️",
+          "titulo": "¿Qué comieron?",
+          "texto": "Y cuánto."
+        },
+        {
+          "ico": "🕐",
+          "titulo": "¿Cuándo se midió?",
+          "texto": "Un momento no es toda la curva."
+        },
+        {
+          "ico": "👥",
+          "titulo": "¿En quién?",
+          "texto": "30 jóvenes sin diabetes no son tú."
+        },
+        {
+          "ico": "📈",
+          "titulo": "¿Y en ti?",
+          "texto": "La respuesta está en tu propia curva."
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Muévete,",
+      "titulo_rojo": "pero más de un minuto.",
+      "cta": "Envíaselo a quien compartió el titular",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🪜 «Un minuto de escaleras después de cenar baja la subida de glucosa un 42 %». ¿Seguro?\n\nEl estudio es serio, pero ese 42 % salió de una bebida de glucosa (unos 75 g de golpe) y medido a los 60 minutos.\n\n🥤 La glucosa líquida entra en minutos, justo cuando el músculo recién activado más capta.\n🍽️ Tu cena entra despacio: proteína, grasa y fibra frenan la subida.\n\nNuestra estimación para una cena real: un 10-20 %, unos 3-8 mg/dl.\n\n✅ Lo que sí vemos en Glucovibes: en más del 80 % de los casos, aplanar la curva pide unos 30 minutos de actividad suave. Una Viber tomó el mismo desayuno buffet dos días: pico de 142 sin moverse y de 115 con un paseo de 30-40 minutos.\n\nCurvas reales; la respuesta varía entre personas.\n\n📩 Envíaselo a quien te pasó el titular.",
+    "hashtags": "#glucosa #mitosnutricion #saludmetabolica #paseo #actividadfisica #ciencia #nutriciondeprecision #glucovibes"
+  },
+  "linkedin": {
+    "texto": "Circula un titular: «un minuto de escaleras después de cenar reduce la subida de glucosa un 42 %».\n\nEl estudio (30 adultos jóvenes sin diabetes) es serio, pero usó una sobrecarga oral de glucosa y midió a los 60 minutos. La glucosa líquida entra en minutos, justo cuando el músculo recién activado está más receptivo. Una cena real entra mucho más despacio.\n\nNuestra estimación para una cena mixta: un 10-20 %, unos 3-8 mg/dl. En los registros de Glucovibes, en más del 80 % de los casos aplanar la curva requiere de media unos 30 minutos de actividad suave.\n\n¿Qué preguntas te haces antes de compartir un dato llamativo?",
+    "hashtags": "#SaludMetabólica #Glucosa #Ciencia #HealthTech #Longevidad"
+  },
+  "nota_revision": "Newsletter enviada el 29-nov-2026; el post sale 7 semanas después. Usa las dos imágenes de la newsletter: el esquema ilustrativo (rotulado) y las curvas reales del buffet (también en la 11, publicada el 24-nov: más de 3 semanas). Se cita el estudio sin nombre de autores en las diapositivas.",
+  "estado": "revisar"
+}

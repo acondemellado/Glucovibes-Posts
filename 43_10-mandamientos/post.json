@@ -1,0 +1,106 @@
+{
+  "id": "43_10-mandamientos",
+  "tema": "Los 10 mandamientos de Glucovibes para cuidar tu glucosa",
+  "pilar": 6,
+  "fuente": [
+    "5ea3bc3357"
+  ],
+  "fecha_sugerida": "2027-01-30 (sábado) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Guárdalo",
+      "titulo": "10 reglas para tu glucosa",
+      "titulo_rojo": "en una sola lista.",
+      "subtitulo": "Lo que hemos aprendido en 100 newsletters."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Del 1",
+      "titulo_rojo": "al 5",
+      "items": [
+        {
+          "ico": "1️⃣",
+          "titulo": "Eres diferente",
+          "texto": "Lo que le va bien a otra persona no tiene por qué irte a ti."
+        },
+        {
+          "ico": "2️⃣",
+          "titulo": "No hay dietas buenas o malas",
+          "texto": "Equilibrio de carbohidratos, grasas y proteínas."
+        },
+        {
+          "ico": "3️⃣",
+          "titulo": "Comida real",
+          "texto": "500 kcal de comida fresca no son 500 de procesado."
+        },
+        {
+          "ico": "4️⃣",
+          "titulo": "Fibra, tu aliada",
+          "texto": "Estabiliza la glucosa y cuida tu microbiota."
+        },
+        {
+          "ico": "5️⃣",
+          "titulo": "Muévete",
+          "texto": "El ejercicio es tu mayor regulador de glucosa."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Del 6",
+      "titulo_rojo": "al 10",
+      "items": [
+        {
+          "ico": "6️⃣",
+          "titulo": "Duerme más de 7 horas",
+          "texto": "Un buen sueño reduce tu necesidad de insulina."
+        },
+        {
+          "ico": "7️⃣",
+          "titulo": "Menos refinados",
+          "texto": "Más hidrato refinado, más insulina."
+        },
+        {
+          "ico": "8️⃣",
+          "titulo": "Insulina alta, peor uso de la grasa",
+          "texto": "Si está alta de forma crónica, tu cuerpo usa peor la grasa como energía."
+        },
+        {
+          "ico": "9️⃣",
+          "titulo": "Pasea tras comer",
+          "texto": "Glucosa más baja y estable."
+        },
+        {
+          "ico": "🔟",
+          "titulo": "Mídete",
+          "texto": "Una vez al año, para ver cómo cambias."
+        }
+      ]
+    },
+    {
+      "tipo": "portada",
+      "chip": "#Glucotip",
+      "titulo": "No se trata de ser perfecto un mes,",
+      "titulo_rojo": "sino constante 6 de 7 días.",
+      "subtitulo": "Y date algún capricho."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Guárdalo",
+      "titulo_rojo": "y vuelve a él.",
+      "cta": "Envíaselo a quien empieza el año con propósitos",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "📋 10 reglas para cuidar tu glucosa, en una sola lista.\n\nEs lo que hemos aprendido en 100 newsletters:\n\n1️⃣ Eres diferente: busca lo que te funciona a ti.\n2️⃣ No hay dietas buenas o malas: equilibrio.\n3️⃣ Comida real antes que procesada.\n4️⃣ La fibra es tu aliada.\n5️⃣ Muévete: es tu mayor regulador de glucosa.\n6️⃣ Duerme más de 7 horas.\n7️⃣ Menos hidratos refinados.\n8️⃣ Con la insulina alta de forma crónica, tu cuerpo usa peor la grasa.\n9️⃣ Pasea después de comer.\n🔟 Mídete al menos una vez al año.\n\n💡 No se trata de ser perfecto un mes, sino constante 6 de 7 días. Y date algún capricho.\n\nGuárdalo 📌 y envíaselo a quien empieza el año con propósitos 📩",
+    "hashtags": "#glucosa #saludmetabolica #habitossaludables #nutriciondeprecision #longevidad #bienestar #propositos #glucovibes"
+  },
+  "linkedin": {
+    "texto": "Después de 100 newsletters, en Glucovibes resumimos lo aprendido en 10 reglas para cuidar la glucosa:\n\n1. Cada persona es diferente.\n2. No hay dietas buenas ni malas: equilibrio.\n3. Comida real antes que procesada.\n4. La fibra es tu aliada.\n5. El ejercicio es el mayor regulador de la glucosa.\n6. Dormir más de 7 horas.\n7. Menos hidratos refinados.\n8. Con insulina alta crónica, el cuerpo usa peor la grasa.\n9. Pasear después de comer.\n10. Medirse al menos una vez al año.\n\nLa clave: constancia 6 de 7 días, no perfección. ¿Cuál te cuesta más?",
+    "hashtags": "#SaludMetabólica #Glucosa #Hábitos #Longevidad #HealthTech"
+  },
+  "nota_revision": "Newsletter n.º 100 (15-jun-2025). El mandamiento 8 se reformula para no sugerir pérdida de peso (regla de afirmaciones de salud). Sin imagen: la curva que trae la newsletter no se explica en el texto.",
+  "estado": "revisar"
+}

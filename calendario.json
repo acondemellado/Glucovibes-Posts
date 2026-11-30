@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -566,7 +566,7 @@
       "fuentes": [
         "91b9634673"
       ],
-      "carpeta": null,
+      "carpeta": "38_predecir-curva-sin-sensor",
       "estado": "pendiente",
       "nota": "Solo la parte de la funcionalidad; sin la promo del Plan Dúo."
     },
@@ -579,7 +579,7 @@
       "fuentes": [
         "f6cfd77bf4"
       ],
-      "carpeta": null,
+      "carpeta": "39_minuto-escaleras-42",
       "estado": "pendiente"
     },
     {
@@ -601,24 +601,26 @@
       "dia": "sábado",
       "hora": "19:30",
       "pilar": 5,
-      "tema": "Qué comer antes de entrenar para rendir sin bajón",
+      "tema": "Cómo afecta: 4 tortitas de arroz vs 2 tortitas con chocolate negro (+69 vs +20 mg/dl)",
       "fuentes": [
-        "3ed0f05e83"
+        "3703782046"
       ],
-      "carpeta": null,
-      "estado": "pendiente"
+      "carpeta": "40_tortitas-vs-chocolate",
+      "estado": "pendiente",
+      "nota": "Sustituye a «Qué comer antes de entrenar»: su fuente (3ed0f05e83) solo enlaza a la app, sin contenido."
     },
     {
       "fecha": "2027-01-26",
       "dia": "martes",
       "hora": "19:30",
       "pilar": 2,
-      "tema": "¿Comer menos alarga la vida? Lo que dicen los datos sobre la restricción calórica",
+      "tema": "¿Hambre 90 minutos después de comer? Hipoglucemia reactiva",
       "fuentes": [
-        "dab6c7f3a9"
+        "b08f45bb78"
       ],
-      "carpeta": null,
-      "estado": "pendiente"
+      "carpeta": "41_hambre-90-minutos",
+      "estado": "pendiente",
+      "nota": "Sustituye a «Restricción calórica»: su fuente (dab6c7f3a9) solo enlaza a la app, sin contenido."
     },
     {
       "fecha": "2027-01-28",
@@ -627,11 +629,11 @@
       "pilar": 3,
       "tema": "Estrés y glucosa: qué pasa dentro cuando te tensas",
       "fuentes": [
-        "a356e02167"
+        "501c6cbe1f"
       ],
-      "carpeta": null,
+      "carpeta": "42_estres-y-glucosa",
       "estado": "pendiente",
-      "nota": "Usar el ejemplo real de la newsletter si trae curva."
+      "nota": "Mismo tema; la fuente a356e02167 solo enlazaba a la app. Se usa la newsletter 501c6cbe1f, con curva real."
     },
     {
       "fecha": "2027-01-30",
@@ -642,7 +644,7 @@
       "fuentes": [
         "5ea3bc3357"
       ],
-      "carpeta": null,
+      "carpeta": "43_10-mandamientos",
       "estado": "pendiente"
     },
     {
@@ -681,6 +683,82 @@
       "carpeta": "31_smoothie-con-toppings",
       "estado": "pendiente",
       "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov)."
+    },
+    {
+      "fecha": "2027-02-09",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Plátano: la misma fruta en más de 30 personas, respuestas muy distintas",
+      "fuentes": [
+        "56b69e54eb"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar."
+    },
+    {
+      "fecha": "2027-02-11",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 4,
+      "tema": "¿Un GlucoScore bajo es siempre malo? Análisis de un caso real",
+      "fuentes": [
+        "5e2a9f219e"
+      ],
+      "carpeta": null,
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-02-13",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 5,
+      "tema": "Comer fuera de casa: 5 trucos cuando no eliges el menú",
+      "fuentes": [
+        "79d7ca2085"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber."
+    },
+    {
+      "fecha": "2027-02-16",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 2,
+      "tema": "¿Refresco light o normal? Lo que dicen los datos sobre los edulcorantes",
+      "fuentes": [
+        "fe5099ab83"
+      ],
+      "carpeta": null,
+      "estado": "pendiente"
+    },
+    {
+      "fecha": "2027-02-18",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 3,
+      "tema": "Menopausia y glucosa: guía sencilla para entender los cambios",
+      "fuentes": [
+        "ea6de08abc"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Pilar «Tu cuerpo a partir de los 40» de la estrategia. Cuidado con afirmaciones de salud."
+    },
+    {
+      "fecha": "2027-02-20",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 6,
+      "tema": "Snacks de movimiento: pequeñas dosis de actividad a lo largo del día",
+      "fuentes": [
+        "05b29a970b"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Sin datos personales de Alberto ni de su familia; en tercera persona (un/una Viber)."
     }
   ],
   "hora_publicacion": "19:30 (Europe/Madrid); Buffer indica que el mejor horario es 19:00-20:00"
