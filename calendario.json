@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -395,7 +395,7 @@
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
       ],
-      "nota_buffer": "Figura como programado, pero en Buffer volvió a borrador el 2026-11-20 a las 20:31 Madrid (no lo hizo el agente; probablemente a mano). No se reprograma hasta que Alberto lo confirme."
+      "nota_buffer": "Programada por el agente el 2026-11-30 para el 22-dic 19:30 (+01:00), pero Alberto la devolvió a borrador en Buffer el 2026-11-30 a las 20:03 Madrid. No se reprograma hasta que lo confirme."
     },
     {
       "fecha": "2026-12-24",
