@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -567,12 +567,13 @@
         "91b9634673"
       ],
       "carpeta": "38_predecir-curva-sin-sensor",
-      "estado": "aprobado",
+      "estado": "programado",
       "nota": "Solo la parte de la funcionalidad; sin la promo del Plan Dúo.",
       "aviso_thread": "1a22c3e9a02877ab",
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
-      ]
+      ],
+      "nota_buffer": "Programada por el agente el 2026-12-03 para el sábado 16-ene-2027 19:30 (+01:00) Madrid (hueco libre: 9/10 programadas)."
     },
     {
       "fecha": "2027-01-19",
