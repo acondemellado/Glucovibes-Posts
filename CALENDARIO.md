@@ -42,7 +42,7 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2027-01-09 | sábado | 6 | Toda tu salud en una sola pantalla | revisar |
 | 2027-01-12 | martes | 1 | Un paseo después de comer: cuanto antes, mejor | revisar |
 | 2027-01-14 | jueves | 3 | Almidón resistente: quinoa recién hecha vs enfriada | revisar |
-| 2027-01-16 | sábado | 6 | Predecir tu curva de glucosa sin sensor: novedad de la app | programado |
+| 2027-01-16 | sábado | 6 | Predecir tu curva de glucosa sin sensor: novedad de la app | aprobado |
 | 2027-01-19 | martes | 2 | ¿Un minuto de escaleras baja tu glucosa un 42 %? No en tu cena | aprobado |
 | 2027-01-21 | jueves | 3 | Los carbohidratos: ni buenos ni malos, depende de cuáles y cuándo | revisar |
 | 2027-01-23 | sábado | 5 | Cómo afecta: 4 tortitas de arroz vs 2 tortitas con chocolate negro (+69 vs +20 mg/dl) | aprobado |
