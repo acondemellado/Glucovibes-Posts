@@ -108,5 +108,8 @@
     "hashtags": "#SaludMetabólica #Nutrición #NutriciónDePrecisión #HealthTech"
   },
   "nota_revision": "Sustituye a la fuente prevista (1cc175011c), que solo enlaza a la app sin contenido; mismo tema con la newsletter ae5e490f62 (24-feb-2024). Sin curvas: es un mito/explicación, no una comparativa de curvas (la comparativa de muesli de esa newsletter ya está en la 25). Se omiten la frase de la newsletter sobre perder peso y la noticia de nadadores (terceros).",
-  "estado": "revisar"
+  "estado": "revisar",
+  "buffer": {
+    "instagram_post_id": "6b169b53b9976d2e7a2fd37f"
+  }
 }

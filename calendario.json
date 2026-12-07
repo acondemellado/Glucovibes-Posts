@@ -687,7 +687,7 @@
         "ae5e490f62"
       ],
       "carpeta": "44_calorias-no-cuentan-igual",
-      "estado": "pendiente",
+      "estado": "revisar",
       "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido."
     },
     {
@@ -700,7 +700,7 @@
         "26c36e82df"
       ],
       "carpeta": "45_cuantas-comidas-al-dia",
-      "estado": "pendiente",
+      "estado": "revisar",
       "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad."
     },
     {
@@ -713,7 +713,7 @@
         "ig:6ad880a1785291f70efedaa0"
       ],
       "carpeta": "31_smoothie-con-toppings",
-      "estado": "pendiente",
+      "estado": "revisar",
       "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov)."
     },
     {
@@ -726,7 +726,7 @@
         "56b69e54eb"
       ],
       "carpeta": "46_platano-33-personas",
-      "estado": "pendiente",
+      "estado": "revisar",
       "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar."
     },
     {
@@ -739,7 +739,7 @@
         "5e2a9f219e"
       ],
       "carpeta": "47_glucoscore-bajo",
-      "estado": "pendiente"
+      "estado": "revisar"
     },
     {
       "fecha": "2027-02-13",
@@ -751,7 +751,7 @@
         "79d7ca2085"
       ],
       "carpeta": "48_comer-fuera",
-      "estado": "pendiente",
+      "estado": "revisar",
       "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber."
     },
     {
