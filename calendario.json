@@ -688,7 +688,8 @@
       ],
       "carpeta": "44_calorias-no-cuentan-igual",
       "estado": "revisar",
-      "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido."
+      "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido.",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-04",
@@ -701,7 +702,8 @@
       ],
       "carpeta": "45_cuantas-comidas-al-dia",
       "estado": "revisar",
-      "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad."
+      "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad.",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-06",
@@ -714,7 +716,8 @@
       ],
       "carpeta": "31_smoothie-con-toppings",
       "estado": "revisar",
-      "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov)."
+      "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov).",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-09",
@@ -727,7 +730,8 @@
       ],
       "carpeta": "46_platano-33-personas",
       "estado": "revisar",
-      "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar."
+      "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar.",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-11",
@@ -739,7 +743,8 @@
         "5e2a9f219e"
       ],
       "carpeta": "47_glucoscore-bajo",
-      "estado": "revisar"
+      "estado": "revisar",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-13",
@@ -752,7 +757,8 @@
       ],
       "carpeta": "48_comer-fuera",
       "estado": "revisar",
-      "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber."
+      "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber.",
+      "aviso_thread": "1a250510cc7cafcf"
     },
     {
       "fecha": "2027-02-16",
