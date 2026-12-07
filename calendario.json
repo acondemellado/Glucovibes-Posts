@@ -687,9 +687,13 @@
         "ae5e490f62"
       ],
       "carpeta": "44_calorias-no-cuentan-igual",
-      "estado": "revisar",
+      "estado": "programado",
       "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido.",
-      "aviso_thread": "1a250510cc7cafcf"
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
     },
     {
       "fecha": "2027-02-04",
@@ -701,9 +705,13 @@
         "26c36e82df"
       ],
       "carpeta": "45_cuantas-comidas-al-dia",
-      "estado": "revisar",
+      "estado": "programado",
       "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad.",
-      "aviso_thread": "1a250510cc7cafcf"
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
     },
     {
       "fecha": "2027-02-06",
@@ -715,9 +723,13 @@
         "ig:6ad880a1785291f70efedaa0"
       ],
       "carpeta": "31_smoothie-con-toppings",
-      "estado": "revisar",
+      "estado": "programado",
       "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov).",
-      "aviso_thread": "1a250510cc7cafcf"
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
     },
     {
       "fecha": "2027-02-09",
@@ -729,9 +741,13 @@
         "56b69e54eb"
       ],
       "carpeta": "46_platano-33-personas",
-      "estado": "revisar",
+      "estado": "aprobado",
       "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar.",
-      "aviso_thread": "1a250510cc7cafcf"
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
     },
     {
       "fecha": "2027-02-11",
@@ -743,8 +759,12 @@
         "5e2a9f219e"
       ],
       "carpeta": "47_glucoscore-bajo",
-      "estado": "revisar",
-      "aviso_thread": "1a250510cc7cafcf"
+      "estado": "aprobado",
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
     },
     {
       "fecha": "2027-02-13",
@@ -756,9 +776,13 @@
         "79d7ca2085"
       ],
       "carpeta": "48_comer-fuera",
-      "estado": "revisar",
+      "estado": "aprobado",
       "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber.",
-      "aviso_thread": "1a250510cc7cafcf"
+      "aviso_thread": "1a250510cc7cafcf",
+      "respuestas_procesadas": [
+        "1a250a2e95765bfb"
+      ],
+      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
     },
     {
       "fecha": "2027-02-16",
