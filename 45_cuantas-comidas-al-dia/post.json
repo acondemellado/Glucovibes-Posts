@@ -1,0 +1,93 @@
+{
+  "id": "45_cuantas-comidas-al-dia",
+  "tema": "¿Cuántas comidas al día? Empieza por el desayuno",
+  "pilar": 3,
+  "fuente": [
+    "26c36e82df"
+  ],
+  "fecha_sugerida": "2027-02-04 (jueves) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Saciedad",
+      "titulo": "¿Cuántas comidas al día?",
+      "titulo_rojo": "Empieza por el desayuno.",
+      "subtitulo": "El número ideal es el que mantiene tu glucosa estable."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Dos desayunos,",
+      "titulo_rojo": "dos mañanas",
+      "src": "curvas.png",
+      "ancho": 940,
+      "nota": "Curvas reales de dos registros en Glucovibes (el equilibrado, tras algo de actividad en ayunas). La respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Por qué",
+      "titulo_rojo": "importa tanto?",
+      "items": [
+        {
+          "ico": "🎢",
+          "titulo": "Pico y bajón",
+          "texto": "Zumo y bollo: subida a 152 y bajada a 79. El cuerpo vuelve a pedir comida."
+        },
+        {
+          "ico": "🟢",
+          "titulo": "Curva estable",
+          "texto": "Proteína, grasa saludable e hidrato integral con fibra: más saciedad."
+        },
+        {
+          "ico": "⏱️",
+          "titulo": "Más margen",
+          "texto": "Si empiezas estable, es más fácil aguantar unas 4 horas entre comidas."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Tu guía",
+      "titulo_rojo": "rápida",
+      "items": [
+        {
+          "ico": "🌙",
+          "titulo": "Cerca de 12 horas",
+          "texto": "Entre la cena y el desayuno."
+        },
+        {
+          "ico": "🍳",
+          "titulo": "Desayuno equilibrado",
+          "texto": "Es tu primera comida, sea a la hora que sea."
+        },
+        {
+          "ico": "🕓",
+          "titulo": "Unas 4 horas entre comidas",
+          "texto": "Una pista, no una norma: 3, 4 o 5 comidas pueden valer."
+        },
+        {
+          "ico": "🛏️",
+          "titulo": "Cena 2 horas antes de dormir",
+          "texto": "Y duerme al menos 7 horas."
+        }
+      ],
+      "nota": "Guárdalo para organizar tu día."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "No hay un número mágico.",
+      "titulo_rojo": "Hay una curva estable.",
+      "cta": "Guárdalo 📌",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🍳 ¿Cuántas comidas al día? Empieza por el desayuno.\n\nMira estas dos mañanas en Glucovibes:\n\n🔴 Zumo, bollo y café con leche: pico de 152 mg/dl y bajada a 79. GlucoScore 5.\n🟢 Desayuno equilibrado, tras algo de actividad en ayunas: pico de 102 mg/dl. GlucoScore 9.\n\nCon pico y bajón, el cuerpo vuelve a pedir comida pronto. Con una curva estable, la saciedad dura más y es más fácil aguantar unas 4 horas entre comidas.\n\n💡 Guía rápida: cerca de 12 horas entre cena y desayuno, desayuno con proteína, grasa saludable e hidrato integral, y cena al menos 2 horas antes de dormir.\n\nNo hay un número mágico: 3, 4 o 5 comidas pueden valer. ¿Cuántas haces tú?\n\nCurvas reales; la respuesta varía entre personas.\n\nGuárdalo para organizar tu día 📌",
+    "hashtags": "#glucosa #saciedad #desayuno #saludmetabolica #nutriciondeprecision #habitossaludables #glucovibes #bienestar"
+  },
+  "linkedin": {
+    "texto": "¿3, 4 o 5 comidas al día? La pregunta suele estar mal planteada.\n\nEn Glucovibes vemos que lo que marca el ritmo del día es la primera comida. Dos registros reales: un desayuno de zumo, bollo y café con leche llegó a 152 mg/dl y cayó a 79 (GlucoScore 5); uno equilibrado, tras algo de actividad en ayunas, se quedó en 102 mg/dl (GlucoScore 9).\n\nCon pico y bajón, el hambre vuelve pronto. Con una curva estable, es más fácil espaciar las comidas unas 4 horas.\n\nPautas sencillas: cerca de 12 horas entre cena y desayuno, desayuno equilibrado, cena al menos 2 horas antes de dormir.\n\n¿Cuántas comidas haces tú al día?",
+    "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "Sustituye a «Índice de saciedad» (fuente 0f6cc2c1e0 solo enlaza a la app, sin contenido); misma franja y tema de saciedad, newsletter 26c36e82df (18-may-2025). La imagen de origen mide 489 px: las dos gráficas se ampliaron x3 y se ven algo blandas. La newsletter no dice si los dos desayunos son de la misma persona; picos 152 y 102 y GlucoScore 5 y 9 leídos en la propia imagen de la app.",
+  "estado": "revisar"
+}

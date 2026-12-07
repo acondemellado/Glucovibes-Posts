@@ -1,0 +1,103 @@
+{
+  "id": "47_glucoscore-bajo",
+  "tema": "¿Un GlucoScore bajo es siempre malo? Análisis de un caso real",
+  "pilar": 4,
+  "fuente": [
+    "5e2a9f219e"
+  ],
+  "fecha_sugerida": "2027-02-11 (jueves) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Indicadores Glucovibes",
+      "titulo": "Comida casera,",
+      "titulo_rojo": "GlucoScore 4.",
+      "subtitulo": "¿Un GlucoScore bajo es malo? No siempre."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "El caso",
+      "titulo_rojo": "de un Viber",
+      "src": "caso.png",
+      "ancho": 520,
+      "nota": "Curva real de un Viber; la respuesta varía entre personas."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Qué dice",
+      "titulo_rojo": "la curva",
+      "items": [
+        {
+          "ico": "📐",
+          "titulo": "Área grande",
+          "texto": "Es lo que más pesa en la nota, junto a una amplitud de +50 mg/dl."
+        },
+        {
+          "ico": "✅",
+          "titulo": "Estabilización perfecta",
+          "texto": "En menos de 2 horas vuelve a su nivel de partida."
+        },
+        {
+          "ico": "🍎",
+          "titulo": "Mucho hidrato junto",
+          "texto": "Lentejas y manzana en la misma comida."
+        },
+        {
+          "ico": "🥣",
+          "titulo": "Fibra triturada",
+          "texto": "Un puré muy triturado protege menos."
+        },
+        {
+          "ico": "🧈",
+          "titulo": "La grasa alarga",
+          "texto": "El chorizo puede hacer mayor el área bajo la curva."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Para",
+      "titulo_rojo": "recordar",
+      "items": [
+        {
+          "ico": "ℹ️",
+          "titulo": "No es una nota de salud",
+          "texto": "Mide el impacto en tu glucosa; según el momento, interesa una u otra."
+        },
+        {
+          "ico": "🍏",
+          "titulo": "Fruta en otro momento",
+          "texto": "Si la comida ya lleva mucho hidrato."
+        },
+        {
+          "ico": "🐟",
+          "titulo": "Proteína magra",
+          "texto": "Mejor que grasa saturada en platos con mucho hidrato."
+        },
+        {
+          "ico": "🚶",
+          "titulo": "Paseo después",
+          "texto": "Mover los músculos ayuda a tu curva."
+        }
+      ],
+      "nota": "Guárdalo para cuando mires tu GlucoScore."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Ni bueno ni malo.",
+      "titulo_rojo": "Es información.",
+      "cta": "Guárdalo 📌",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "📈 Comida casera y equilibrada… y GlucoScore 4.\n\nUn Viber nos preguntó por esta comida: guiso de lentejas, puré de verduras, chorizo y una manzana. Su glucosa subió hasta 150 mg/dl.\n\n¿Qué dice la curva?\n📐 Área bajo la curva grande y amplitud de +50 mg/dl: es lo que baja la nota.\n✅ Estabilización perfecta: en menos de 2 horas volvió a su nivel de partida.\n🍎 Lentejas y manzana suman mucho hidrato.\n🥣 El puré muy triturado protege menos.\n🧈 La grasa del chorizo puede alargar la subida.\n\n💡 El GlucoScore no dice si una comida es sana o no: mide su impacto en tu glucosa. Y según el momento, interesa una puntuación u otra.\n\nCurva real; la respuesta varía entre personas.\n\nGuárdalo para cuando mires tu GlucoScore 📌",
+    "hashtags": "#glucoscore #glucosa #saludmetabolica #nutriciondeprecision #monitorizaciondeglucosa #comidacasera #glucovibes #ciencia"
+  },
+  "linkedin": {
+    "texto": "Una comida casera y equilibrada puede sacar un GlucoScore bajo. Y no pasa nada.\n\nUna persona que usa Glucovibes comió guiso de lentejas, puré de verduras, chorizo y manzana. Pico de 150 mg/dl, amplitud de +50 mg/dl y un área bajo la curva grande: GlucoScore 4. Pero la estabilización fue perfecta: en menos de 2 horas volvió a su nivel de partida.\n\nLa suma de hidratos (lentejas y manzana), la fibra muy triturada del puré y la grasa del chorizo explican la curva.\n\nEl GlucoScore no es una nota de salud: mide el impacto en la glucosa, y según el momento interesa una puntuación u otra.\n\n¿Cómo interpretas tú los indicadores de tus comidas?",
+    "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "Captura de la app de la newsletter (522 px de ancho, se muestra casi a tamaño real). En la newsletter el caso lleva el nombre del Viber; aquí es anónimo. El pico de 150 mg/dl se lee en la gráfica; +50 mg/dl y la estabilización en menos de 2 h vienen del texto.",
+  "estado": "revisar"
+}

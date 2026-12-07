@@ -42,7 +42,7 @@
       "titulo_rojo": "suavizan el pico",
       "src": "curvas.png",
       "ancho": 940,
-      "nota": "Curvas reales de una Viber; picos leídos en la gráfica. La respuesta puede variar entre personas."
+      "nota": "Curvas reales de una Viber. La respuesta puede variar entre personas."
     },
     {
       "tipo": "lista",
@@ -67,28 +67,44 @@
       ]
     },
     {
-      "tipo": "portada",
-      "chip": "#Glucotip",
-      "titulo": "¿Smoothie?",
-      "titulo_rojo": "Con toppings.",
-      "subtitulo": "Añade fibra, proteína y grasas saludables para una curva más estable."
+      "tipo": "lista",
+      "titulo": "Tu smoothie,",
+      "titulo_rojo": "mejor",
+      "items": [
+        {
+          "ico": "🍓",
+          "titulo": "Fruta entera por encima",
+          "texto": "Conserva su estructura y su fibra."
+        },
+        {
+          "ico": "🌰",
+          "titulo": "Semillas",
+          "texto": "Fibra y grasa saludable."
+        },
+        {
+          "ico": "🥜",
+          "titulo": "Crema de cacahuete",
+          "texto": "Proteína y grasa que ralentizan la digestión."
+        }
+      ],
+      "nota": "Guárdalo para tu próximo desayuno."
     },
     {
       "tipo": "cierre",
       "titulo": "Deja de adivinar.",
       "titulo_rojo": "Mídelo.",
-      "cta": "Descubre tu respuesta",
+      "cta": "Guárdalo 📌",
       "web": "glucovibes.com"
     }
   ],
   "instagram": {
-    "caption": "🥤 Hoy, en «Cómo afecta»: el mismo smoothie, solo o con toppings.\n\nUna Viber tomó la misma base de plátano y frutos rojos en dos formatos: completamente triturada, y con fruta entera, semillas y crema de cacahuete por encima.\n\n📈 Solo, su pico llegó a unos 134 mg/dl. Con toppings, se quedó en unos 121, con una subida más suave.\n\n¿Por qué? Al triturar la fruta pierde estructura. La fibra, la proteína y la grasa de los toppings ralentizan la digestión.\n\n#Glucotip: si haces smoothies, ponles toppings.\n\nGuárdalo para tu próximo desayuno 📌",
+    "caption": "🥤 Mismo smoothie. Distinta curva.\n\nUna Viber tomó la misma base de plátano y frutos rojos en dos formatos: completamente triturada, y con fruta entera, semillas y crema de cacahuete por encima.\n\n📈 Solo, su pico llegó a 134 mg/dl. Con toppings, se quedó en 121, con una subida más suave.\n\n¿Por qué? Al triturar la fruta pierde estructura. La fibra, la proteína y la grasa de los toppings ralentizan la digestión.\n\n#Glucotip: si haces smoothies, ponles toppings.\n\nGuárdalo para tu próximo desayuno 📌",
     "hashtags": "#comoafecta #glucosa #smoothie #saludmetabolica #impactoglucemico #nutriciondeprecision #desayunosaludable #glucovibes"
   },
   "linkedin": {
-    "texto": "La presentación de un alimento también cambia su impacto en la glucosa.\n\nUna usuaria de Glucovibes tomó la misma base de smoothie (plátano y frutos rojos) en dos formatos: solo y triturado, o con toppings de fruta entera, semillas y crema de cacahuete. Mantuvo constantes la base, el ejercicio y el estrés.\n\nSolo, su pico llegó a unos 134 mg/dl; con toppings, a unos 121, con una curva más estable. Al triturar la fruta se pierde parte de su estructura; la fibra, la proteína y la grasa ralentizan la digestión.\n\nPequeños cambios, curvas distintas. ¿Qué le pones a tu smoothie?",
+    "texto": "La presentación de un alimento también cambia su impacto en la glucosa.\n\nUna persona que usa Glucovibes tomó la misma base de smoothie (plátano y frutos rojos) en dos formatos: solo y triturado, o con toppings de fruta entera, semillas y crema de cacahuete. Mantuvo constantes la base, el ejercicio y el estrés.\n\nSolo, su pico llegó a 134 mg/dl; con toppings, a 121, con una curva más estable. Al triturar la fruta se pierde parte de su estructura; la fibra, la proteína y la grasa ralentizan la digestión.\n\nPequeños cambios, curvas distintas. ¿Qué le pones a tu smoothie?",
     "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
   },
-  "nota_revision": "El reel no da cifras: ≈134 y ≈121 mg/dl son lectura de la gráfica. Curvas sacadas de la miniatura del reel en Buffer (la URL del vídeo da 403), sin poder comprobar los subtítulos.",
+  "nota_revision": "Cifras comprobadas el 07/12 en los subtítulos del reel («Provocó un pico de 134 mg/dl», «Se quedó en 121 mg/dl»): coinciden con el texto. Las curvas siguen siendo las de la miniatura del reel (el vídeo de Buffer da 403; el reel en Instagram solo se sirve a 360 px).",
   "estado": "revisar"
 }

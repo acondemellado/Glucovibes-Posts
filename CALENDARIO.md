@@ -49,8 +49,8 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2027-01-26 | martes | 2 | ¿Hambre 90 minutos después de comer? Hipoglucemia reactiva | aprobado |
 | 2027-01-28 | jueves | 3 | Estrés y glucosa: qué pasa dentro cuando te tensas | aprobado |
 | 2027-01-30 | sábado | 6 | Los 10 mandamientos de Glucovibes para cuidar tu glucosa | aprobado |
-| 2027-02-02 | martes | 2 | 100 kcal no son 100 kcal: proteína vs grasa | pendiente |
-| 2027-02-04 | jueves | 3 | Índice de saciedad: alimentos que te quitan el hambre de verdad | pendiente |
+| 2027-02-02 | martes | 2 | 100 kcal no siempre son 100 kcal: cuánto absorbes depende de cómo lo comes | pendiente |
+| 2027-02-04 | jueves | 3 | ¿Cuántas comidas al día? Empieza por el desayuno | pendiente |
 | 2027-02-06 | sábado | 5 | Smoothie: triturado solo vs con toppings (fibra, proteína, grasa) | pendiente |
 | 2027-02-09 | martes | 1 | Plátano: la misma fruta en más de 30 personas, respuestas muy distintas | pendiente |
 | 2027-02-11 | jueves | 4 | ¿Un GlucoScore bajo es siempre malo? Análisis de un caso real | pendiente |
@@ -58,3 +58,9 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2027-02-16 | martes | 2 | ¿Refresco light o normal? Lo que dicen los datos sobre los edulcorantes | pendiente |
 | 2027-02-18 | jueves | 3 | Menopausia y glucosa: guía sencilla para entender los cambios | pendiente |
 | 2027-02-20 | sábado | 6 | Snacks de movimiento: pequeñas dosis de actividad a lo largo del día | pendiente |
+| 2027-02-23 | martes | 1 | Mismo desayuno, tres curvas: aislado, tras fuerza o con paseo | pendiente |
+| 2027-02-25 | jueves | 3 | Luz del sol, vitamina D y glucosa | pendiente |
+| 2027-02-27 | sábado | 5 | Fruta sin miedo al pico: claves para incluirla en tu día | pendiente |
+| 2027-03-02 | martes | 1 | ¿Borrachera de glucosa? Un día de picoteo de vacaciones vs días con pautas | pendiente |
+| 2027-03-04 | jueves | 3 | Mitocondrias: la fábrica de energía de tus células | pendiente |
+| 2027-03-06 | sábado | 5 | Hidratos: el bueno, el feo y el malo. Guía para elegirlos | pendiente |

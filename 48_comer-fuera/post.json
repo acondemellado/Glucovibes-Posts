@@ -1,0 +1,120 @@
+{
+  "id": "48_comer-fuera",
+  "tema": "Comer fuera de casa: 5 trucos cuando no eliges el menú",
+  "pilar": 5,
+  "fuente": [
+    "79d7ca2085"
+  ],
+  "fecha_sugerida": "2027-02-13 (sábado) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Comer fuera",
+      "titulo": "Menú «healthy»,",
+      "titulo_rojo": "GlucoScore 1.",
+      "subtitulo": "Cuando no eliges lo que comes: 5 trucos que ayudan."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Lo que vio",
+      "titulo_rojo": "una Viber",
+      "src": "curva.png",
+      "ancho": 600,
+      "nota": "Curva real de una Viber; la respuesta varía entre personas."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Una comida",
+      "titulo_rojo": "de pie",
+      "items": [
+        {
+          "etq": "Subida",
+          "valor": "+70",
+          "unidad": "mg/dl",
+          "det": "partía de 90",
+          "nivel": "mala"
+        },
+        {
+          "etq": "2 horas después",
+          "valor": ">120",
+          "unidad": "",
+          "det": "mg/dl: todavía arriba",
+          "nivel": "mala"
+        }
+      ],
+      "nota": "Salmón, carne, atún, fruta, arroz con verduras y algún panecillo y rebozado."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Cómo",
+      "titulo_rojo": "es posible?",
+      "items": [
+        {
+          "ico": "🧂",
+          "titulo": "Azúcar escondido",
+          "texto": "En ese menú se añadía azúcar a la paella y a la carne, y una salsa era dulce."
+        },
+        {
+          "ico": "🍳",
+          "titulo": "Cocina y aceite",
+          "texto": "Mucha grasa alarga la subida."
+        },
+        {
+          "ico": "✖️",
+          "titulo": "Efecto multiplicador",
+          "texto": "Refinados más grasa: digestión pesada y sopor de sobremesa."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "5 trucos",
+      "titulo_rojo": "para comer fuera",
+      "items": [
+        {
+          "ico": "🥗",
+          "titulo": "Verde primero",
+          "texto": "Una ensalada aporta fibra de base."
+        },
+        {
+          "ico": "🐟",
+          "titulo": "Lo menos procesado",
+          "texto": "Menos refinado, menos impacto."
+        },
+        {
+          "ico": "🍟",
+          "titulo": "Evita los fritos",
+          "texto": "Y la sobremesa será más ligera."
+        },
+        {
+          "ico": "❓",
+          "titulo": "Pregunta por las salsas",
+          "texto": "Pide que no te pongan las más dulces."
+        },
+        {
+          "ico": "🚶",
+          "titulo": "Muévete después",
+          "texto": "20-30 minutos de paseo, si puedes."
+        }
+      ],
+      "nota": "Guárdalo para tu próxima comida fuera."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Fuera de casa,",
+      "titulo_rojo": "también decides tú.",
+      "cta": "Envíaselo a quien come fuera a diario 📩",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🍽️ Menú «healthy»… y GlucoScore 1.\n\nUna Viber comió de pie en un catering: salmón, carne, atún, fruta, arroz con verduras y algún panecillo y rebozado. Sobre el papel, nada raro.\n\n📈 Su glucosa subió +70 mg/dl desde 90 y, dos horas después, seguía por encima de 120.\n\n¿Cómo es posible? En ese menú se añadía azúcar a la paella y a la carne, una salsa era dulce y había mucho aceite. Refinados y grasa juntos: digestión pesada y sopor de sobremesa.\n\n💡 5 trucos cuando no eliges el menú:\n🥗 Verde primero\n🐟 Lo menos procesado\n🍟 Evita los fritos\n❓ Pregunta por las salsas\n🚶 Muévete 20-30 minutos después\n\nCurva real; la respuesta varía entre personas.\n\n📩 Envíaselo a quien come fuera a diario. Y guárdalo 📌",
+    "hashtags": "#comerfuera #glucosa #saludmetabolica #glucoscore #nutriciondeprecision #habitossaludables #glucovibes #bienestar"
+  },
+  "linkedin": {
+    "texto": "Comer fuera es el gran reto de quien cuida su alimentación: no decides cómo se cocina.\n\nUna persona que usa Glucovibes comió en un catering de pie: salmón, carne, atún, fruta y arroz con verduras, con algún panecillo y rebozado. Resultado: GlucoScore 1. Su glucosa subió +70 mg/dl desde 90 y dos horas después seguía por encima de 120 mg/dl. La explicación estaba en la cocina: azúcar añadido a la paella y a la carne, una salsa dulce y mucho aceite.\n\nCinco trucos que ayudan: verde primero, lo menos procesado, evitar fritos, preguntar por las salsas y moverse después.\n\n¿Cuántas veces comes fuera a la semana?",
+    "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "La newsletter cuenta el caso en primera persona (Alberto) y nombra a amigos: aquí va como «una Viber» y sin nombres. Captura de la app recortada sin la cabecera de fecha. Pico 163 mg/dl visible en la gráfica; +70 y >120 a las 2 h vienen del texto.",
+  "estado": "revisar"
+}

@@ -682,24 +682,26 @@
       "dia": "martes",
       "hora": "19:30",
       "pilar": 2,
-      "tema": "100 kcal no son 100 kcal: proteína vs grasa",
+      "tema": "100 kcal no siempre son 100 kcal: cuánto absorbes depende de cómo lo comes",
       "fuentes": [
-        "1cc175011c"
+        "ae5e490f62"
       ],
-      "carpeta": null,
-      "estado": "pendiente"
+      "carpeta": "44_calorias-no-cuentan-igual",
+      "estado": "pendiente",
+      "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido."
     },
     {
       "fecha": "2027-02-04",
       "dia": "jueves",
       "hora": "19:30",
       "pilar": 3,
-      "tema": "Índice de saciedad: alimentos que te quitan el hambre de verdad",
+      "tema": "¿Cuántas comidas al día? Empieza por el desayuno",
       "fuentes": [
-        "0f6cc2c1e0"
+        "26c36e82df"
       ],
-      "carpeta": null,
-      "estado": "pendiente"
+      "carpeta": "45_cuantas-comidas-al-dia",
+      "estado": "pendiente",
+      "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad."
     },
     {
       "fecha": "2027-02-06",
@@ -723,7 +725,7 @@
       "fuentes": [
         "56b69e54eb"
       ],
-      "carpeta": null,
+      "carpeta": "46_platano-33-personas",
       "estado": "pendiente",
       "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar."
     },
@@ -736,7 +738,7 @@
       "fuentes": [
         "5e2a9f219e"
       ],
-      "carpeta": null,
+      "carpeta": "47_glucoscore-bajo",
       "estado": "pendiente"
     },
     {
@@ -748,7 +750,7 @@
       "fuentes": [
         "79d7ca2085"
       ],
-      "carpeta": null,
+      "carpeta": "48_comer-fuera",
       "estado": "pendiente",
       "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber."
     },
@@ -789,6 +791,84 @@
       "carpeta": null,
       "estado": "pendiente",
       "nota": "Sin datos personales de Alberto ni de su familia; en tercera persona (un/una Viber)."
+    },
+    {
+      "fecha": "2027-02-23",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Mismo desayuno, tres curvas: aislado, tras fuerza o con paseo",
+      "fuentes": [
+        "c5f7980f75"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Comparativa con las curvas de la newsletter (tres desayunos del mismo Viber); si no son legibles, dejar en revisar. Contar en tercera persona."
+    },
+    {
+      "fecha": "2027-02-25",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 3,
+      "tema": "Luz del sol, vitamina D y glucosa",
+      "fuentes": [
+        "daa635d181"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Cuidado con afirmaciones de salud: nada de prometer mejoras; suplementación solo «consulta a un profesional»."
+    },
+    {
+      "fecha": "2027-02-27",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 5,
+      "tema": "Fruta sin miedo al pico: claves para incluirla en tu día",
+      "fuentes": [
+        "245734b57f"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Sin promesas de control de peso. Separar del plátano (09-feb): enfoque en cuándo y con qué tomarla."
+    },
+    {
+      "fecha": "2027-03-02",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "¿Borrachera de glucosa? Un día de picoteo de vacaciones vs días con pautas",
+      "fuentes": [
+        "6857edf191"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Comparativa con las curvas de la newsletter (mismo Viber); sin presentarlo como testimonio de venta ni diagnóstico (>200 mg/dl)."
+    },
+    {
+      "fecha": "2027-03-04",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 3,
+      "tema": "Mitocondrias: la fábrica de energía de tus células",
+      "fuentes": [
+        "7ae83705e1"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Sin prometer rendimiento."
+    },
+    {
+      "fecha": "2027-03-06",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 5,
+      "tema": "Hidratos: el bueno, el feo y el malo. Guía para elegirlos",
+      "fuentes": [
+        "409a6ac4d6"
+      ],
+      "carpeta": null,
+      "estado": "pendiente",
+      "nota": "Guía guardable; distinta de la 14 (carbohidratos, 21-ene): centrarse en cómo elegir en la compra."
     }
   ],
   "hora_publicacion": "19:30 (Europe/Madrid); Buffer indica que el mejor horario es 19:00-20:00"

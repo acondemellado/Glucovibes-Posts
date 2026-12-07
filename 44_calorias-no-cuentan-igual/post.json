@@ -1,0 +1,112 @@
+{
+  "id": "44_calorias-no-cuentan-igual",
+  "tema": "100 kcal no siempre son 100 kcal: cuánto absorbes depende de cómo lo comes",
+  "pilar": 2,
+  "fuente": [
+    "ae5e490f62"
+  ],
+  "fecha_sugerida": "2027-02-02 (martes) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Mito o dato",
+      "titulo": "100 kcal",
+      "titulo_rojo": "no siempre son 100 kcal.",
+      "subtitulo": "Lo que absorbes depende de cómo lo comes."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Las mismas",
+      "titulo_rojo": "almendras",
+      "items": [
+        {
+          "etq": "Molidas",
+          "valor": "≈100",
+          "unidad": "%",
+          "det": "de sus kcal se absorben",
+          "nivel": "mala"
+        },
+        {
+          "etq": "Crudas y enteras",
+          "valor": "≈75",
+          "unidad": "%",
+          "det": "de sus kcal se absorben",
+          "nivel": "buena"
+        }
+      ],
+      "nota": "Por cada 100 kcal de almendras. Valores aproximados."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Qué cambia",
+      "titulo_rojo": "lo que absorbes?",
+      "items": [
+        {
+          "ico": "🥣",
+          "titulo": "Triturar o moler",
+          "texto": "Rompe la estructura: más calorías disponibles y subida más rápida."
+        },
+        {
+          "ico": "🌾",
+          "titulo": "La fibra",
+          "texto": "Una parte pasa sin digerirse del todo."
+        },
+        {
+          "ico": "❄️",
+          "titulo": "Enfriar el almidón",
+          "texto": "Arroz o patata del día anterior: almidón resistente, menos absorción y menos pico."
+        },
+        {
+          "ico": "🦠",
+          "titulo": "Tu microbiota",
+          "texto": "Cada persona extrae distinta energía de lo mismo."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Para que cuente",
+      "titulo_rojo": "a tu favor",
+      "items": [
+        {
+          "ico": "🍊",
+          "titulo": "Mejor entero",
+          "texto": "Fruta entera mejor que zumo; avena en copos mejor que harina; dátil mejor que pasta de dátil."
+        },
+        {
+          "ico": "🚫",
+          "titulo": "Menos ultraprocesado",
+          "texto": "Poca fibra y mucha densidad calórica."
+        },
+        {
+          "ico": "🍟",
+          "titulo": "Menos fritos",
+          "texto": "Suben la densidad calórica y se digieren más fácil."
+        },
+        {
+          "ico": "🍚",
+          "titulo": "Prueba el táper de ayer",
+          "texto": "Arroz o patata cocidos y enfriados."
+        }
+      ],
+      "nota": "Guárdalo para tu próxima compra."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "No cuentes solo calorías.",
+      "titulo_rojo": "Mira cómo las comes.",
+      "cta": "Envíaselo a quien lo cuenta todo 📩",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🔢 100 kcal no siempre son 100 kcal.\n\nLo que llega a tu cuerpo depende de cómo comes cada alimento. Un ejemplo: de las almendras molidas absorbes casi el 100 % de sus calorías. Crudas y enteras, en torno al 75 %.\n\n¿Qué cambia lo que absorbes?\n🥣 Triturar o moler: rompe la estructura.\n🌾 La fibra: una parte pasa sin digerirse del todo.\n❄️ Enfriar arroz o patata: se forma almidón resistente, con menos absorción y menos pico.\n🦠 Tu microbiota: cada persona extrae distinta energía de lo mismo.\n\n💡 #Glucotip: mejor entero que triturado. Fruta entera mejor que zumo, copos mejor que harina.\n\n📩 Envíaselo a quien lo cuenta todo en calorías. Y guárdalo para tu próxima compra 📌",
+    "hashtags": "#mitoodato #calorias #glucosa #saludmetabolica #nutriciondeprecision #fibra #habitossaludables #ciencia #glucovibes"
+  },
+  "linkedin": {
+    "texto": "«Una caloría es una caloría.» Sobre el papel, sí. En tu cuerpo, no tanto.\n\nLa energía que absorbes de un alimento depende de cómo lo comes. Con las almendras se ve claro: molidas, se absorbe casi el 100 % de sus calorías; crudas y enteras, en torno al 75 %.\n\nInfluyen la preparación (triturar o moler aumenta la disponibilidad), la fibra (una parte pasa sin digerirse), la temperatura del almidón (el arroz o la patata enfriados forman almidón resistente) y la microbiota de cada persona.\n\nEn Glucovibes lo vemos también en las curvas: lo entero y poco procesado suele dar subidas más suaves que lo triturado.\n\n¿Lo tenías en cuenta al leer una etiqueta?",
+    "hashtags": "#SaludMetabólica #Nutrición #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "Sustituye a la fuente prevista (1cc175011c), que solo enlaza a la app sin contenido; mismo tema con la newsletter ae5e490f62 (24-feb-2024). Sin curvas: es un mito/explicación, no una comparativa de curvas (la comparativa de muesli de esa newsletter ya está en la 25). Se omiten la frase de la newsletter sobre perder peso y la noticia de nadadores (terceros).",
+  "estado": "revisar"
+}

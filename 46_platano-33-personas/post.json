@@ -1,0 +1,110 @@
+{
+  "id": "46_platano-33-personas",
+  "tema": "Plátano: la misma fruta en 33 personas, respuestas muy distintas",
+  "pilar": 1,
+  "fuente": [
+    "56b69e54eb"
+  ],
+  "fecha_sugerida": "2027-02-09 (martes) 19:30",
+  "slides": [
+    {
+      "tipo": "portada",
+      "chip": "Misma comida, distinta respuesta",
+      "titulo": "El mismo plátano.",
+      "titulo_rojo": "33 respuestas.",
+      "subtitulo": "¿Dispara la glucosa? Depende de quién se lo coma."
+    },
+    {
+      "tipo": "imagen",
+      "titulo": "Del 3",
+      "titulo_rojo": "al 10",
+      "src": "glucoscores.png",
+      "ancho": 720,
+      "nota": "GlucoScore tras un plátano en 33 Vibers: cada barra es una persona. A más puntuación, menos impacto. La respuesta varía entre personas."
+    },
+    {
+      "tipo": "cifras",
+      "titulo": "Mismo plátano,",
+      "titulo_rojo": "otra puntuación",
+      "items": [
+        {
+          "etq": "La más baja",
+          "valor": "3",
+          "unidad": "/10",
+          "det": "en 2 personas",
+          "nivel": "mala"
+        },
+        {
+          "etq": "La más alta",
+          "valor": "10",
+          "unidad": "/10",
+          "det": "en 2 personas",
+          "nivel": "buena"
+        }
+      ],
+      "nota": "La mitad de la muestra quedó por debajo de 6."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Por qué",
+      "titulo_rojo": "tanta diferencia?",
+      "items": [
+        {
+          "ico": "🍌",
+          "titulo": "La madurez",
+          "texto": "Cuanto más maduro, más azúcar simple y más impacto."
+        },
+        {
+          "ico": "🍽️",
+          "titulo": "Solo o acompañado",
+          "texto": "Sin grasa ni proteína, se absorbe más rápido."
+        },
+        {
+          "ico": "🧬",
+          "titulo": "Tu metabolismo",
+          "texto": "Cada persona responde distinto a la misma fruta."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Cómo tomarlo",
+      "titulo_rojo": "con cabeza",
+      "items": [
+        {
+          "ico": "🚴",
+          "titulo": "Cerca de la actividad",
+          "texto": "Antes, durante o después de moverte."
+        },
+        {
+          "ico": "🥜",
+          "titulo": "Acompañado",
+          "texto": "Con frutos secos, yogur natural o algo de proteína."
+        },
+        {
+          "ico": "🌙",
+          "titulo": "Mejor no de noche",
+          "texto": "Al final del día puede desestabilizar tu glucosa antes de dormir."
+        }
+      ],
+      "nota": "Guárdalo para tu próximo plátano."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Tu respuesta",
+      "titulo_rojo": "es tuya.",
+      "cta": "Envíaselo a quien ha dejado el plátano por miedo 📩",
+      "web": "glucovibes.com"
+    }
+  ],
+  "instagram": {
+    "caption": "🍌 El mismo plátano. 33 respuestas.\n\n33 Vibers comieron un plátano y la app puntuó su impacto con el GlucoScore (de 1 a 10: a más puntuación, menos impacto).\n\n📊 La más baja: 3, en dos personas. La más alta: 10, también en dos. Entre medias, una escalera de puntuaciones. La mitad quedó por debajo de 6.\n\n¿Por qué tanta diferencia? Influyen la madurez (más maduro, más azúcar simple), si lo comes solo o acompañado y el metabolismo de cada persona.\n\n💡 #Glucotip: tómalo cerca de la actividad o acompañado de frutos secos, yogur natural o algo de proteína. Y mejor no al final del día.\n\nDatos reales de 33 Vibers; la respuesta varía entre personas.\n\n📩 Envíaselo a quien ha dejado el plátano por miedo al pico.",
+    "hashtags": "#comoafecta #glucosa #platano #fruta #saludmetabolica #nutriciondeprecision #glucoscore #glucovibes"
+  },
+  "linkedin": {
+    "texto": "¿El plátano dispara la glucosa? Depende, y mucho, de quién se lo coma.\n\nEn Glucovibes comparamos el GlucoScore (de 1 a 10; a más puntuación, menos impacto) de 33 personas tras comer un plátano. La puntuación más baja fue un 3 y la más alta un 10, con una escalera casi continua entre medias. La mitad quedó por debajo de 6.\n\nLa madurez, si se come solo o acompañado y el metabolismo de cada persona explican buena parte de la diferencia.\n\nPor eso los consejos «para todos» se quedan cortos: tu respuesta es tuya.\n\n¿Qué alimento te ha sorprendido más en tus datos?",
+    "hashtags": "#SaludMetabólica #Glucosa #NutriciónDePrecisión #HealthTech"
+  },
+  "nota_revision": "La imagen de impacto es el gráfico de barras de la newsletter (GlucoScore de 33 Vibers), no dos curvas: es lo que muestra la fuente. Ojo: el lote de ideas del 07/12 propone un reel en cámara sobre el plátano (estudio Weizmann) para el sáb 20/02, 11 días después.",
+  "estado": "revisar"
+}
