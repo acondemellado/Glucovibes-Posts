@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -741,13 +741,13 @@
         "56b69e54eb"
       ],
       "carpeta": "46_platano-33-personas",
-      "estado": "aprobado",
+      "estado": "programado",
       "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
+      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-09 19:30 (+01:00) al quedar hueco (7/10 programadas)."
     },
     {
       "fecha": "2027-02-11",
@@ -759,12 +759,12 @@
         "5e2a9f219e"
       ],
       "carpeta": "47_glucoscore-bajo",
-      "estado": "aprobado",
+      "estado": "programado",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
+      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-11 19:30 (+01:00) al quedar hueco (7/10 programadas)."
     },
     {
       "fecha": "2027-02-13",
@@ -776,13 +776,13 @@
         "79d7ca2085"
       ],
       "carpeta": "48_comer-fuera",
-      "estado": "aprobado",
+      "estado": "programado",
       "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Aprobada (OK del 07-dic); sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-12-07)."
+      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-13 19:30 (+01:00) al quedar hueco (7/10 programadas)."
     },
     {
       "fecha": "2027-02-16",
