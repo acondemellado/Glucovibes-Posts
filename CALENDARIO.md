@@ -32,11 +32,11 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2026-12-17 | jueves | 3 | La fibra, tu gran aliada: cómo llegar a 25 g al día | programado |
 | 2026-12-19 | sábado | 5 | Receta: Turrón Glucovibes de almendra y pistacho | programado |
 | 2026-12-22 | martes | 1 | Cómo afecta: mismo desayuno tras dormir mal vs dormir bien | programado |
-| 2026-12-24 | jueves | 3 | Mismo dulce, distinto momento: palmera en el sofá vs tras la bici | aprobado |
-| 2026-12-26 | sábado | 6 | Tu salud es un coche: los pilares de un estilo de vida saludable | aprobado |
+| 2026-12-24 | jueves | 3 | Mismo dulce, distinto momento: palmera en el sofá vs tras la bici | programado |
+| 2026-12-26 | sábado | 6 | Tu salud es un coche: los pilares de un estilo de vida saludable | programado |
 | 2026-12-29 | martes | 1 | Cómo afecta: puré instantáneo vs puré casero | revisar |
-| 2026-12-31 | jueves | 6 | Feliz 2027: pon vida a tus años | aprobado |
-| 2027-01-02 | sábado | 4 | Tus analíticas, mejor cada vez: mira tu evolución | aprobado |
+| 2026-12-31 | jueves | 6 | Feliz 2027: pon vida a tus años | programado |
+| 2027-01-02 | sábado | 4 | Tus analíticas, mejor cada vez: mira tu evolución | programado |
 | 2027-01-05 | martes | 2 | Pedalear en ayunas: la glucosa de una Viber bajó a 55 (y cómo evitar el bajón) | revisar |
 | 2027-01-07 | jueves | 4 | Tu indicador de salud metabólica: un predictor, no una nota | revisar |
 | 2027-01-09 | sábado | 6 | Toda tu salud en una sola pantalla | revisar |
@@ -49,12 +49,12 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2027-01-26 | martes | 2 | ¿Hambre 90 minutos después de comer? Hipoglucemia reactiva | aprobado |
 | 2027-01-28 | jueves | 3 | Estrés y glucosa: qué pasa dentro cuando te tensas | aprobado |
 | 2027-01-30 | sábado | 6 | Los 10 mandamientos de Glucovibes para cuidar tu glucosa | aprobado |
-| 2027-02-02 | martes | 2 | 100 kcal no siempre son 100 kcal: cuánto absorbes depende de cómo lo comes | programado |
-| 2027-02-04 | jueves | 3 | ¿Cuántas comidas al día? Empieza por el desayuno | programado |
-| 2027-02-06 | sábado | 5 | Smoothie: triturado solo vs con toppings (fibra, proteína, grasa) | programado |
-| 2027-02-09 | martes | 1 | Plátano: la misma fruta en más de 30 personas, respuestas muy distintas | programado |
-| 2027-02-11 | jueves | 4 | ¿Un GlucoScore bajo es siempre malo? Análisis de un caso real | programado |
-| 2027-02-13 | sábado | 5 | Comer fuera de casa: 5 trucos cuando no eliges el menú | programado |
+| 2027-02-02 | martes | 2 | 100 kcal no siempre son 100 kcal: cuánto absorbes depende de cómo lo comes | aprobado |
+| 2027-02-04 | jueves | 3 | ¿Cuántas comidas al día? Empieza por el desayuno | aprobado |
+| 2027-02-06 | sábado | 5 | Smoothie: triturado solo vs con toppings (fibra, proteína, grasa) | aprobado |
+| 2027-02-09 | martes | 1 | Plátano: la misma fruta en más de 30 personas, respuestas muy distintas | aprobado |
+| 2027-02-11 | jueves | 4 | ¿Un GlucoScore bajo es siempre malo? Análisis de un caso real | aprobado |
+| 2027-02-13 | sábado | 5 | Comer fuera de casa: 5 trucos cuando no eliges el menú | aprobado |
 | 2027-02-16 | martes | 2 | ¿Refresco light o normal? Lo que dicen los datos sobre los edulcorantes | pendiente |
 | 2027-02-18 | jueves | 3 | Menopausia y glucosa: guía sencilla para entender los cambios | pendiente |
 | 2027-02-20 | sábado | 6 | Snacks de movimiento: pequeñas dosis de actividad a lo largo del día | pendiente |

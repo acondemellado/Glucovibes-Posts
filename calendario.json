@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-12",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -408,7 +408,7 @@
         "bbd61678c8"
       ],
       "carpeta": "20_dulce-tras-moverte",
-      "estado": "aprobado",
+      "estado": "programado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
@@ -427,7 +427,7 @@
         "9a1d4e1258"
       ],
       "carpeta": "21_pilares-estilo-vida",
-      "estado": "aprobado",
+      "estado": "programado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
@@ -458,7 +458,7 @@
       "tema": "Feliz 2027: pon vida a tus años",
       "fuentes": [],
       "carpeta": "36_feliz-2027",
-      "estado": "aprobado",
+      "estado": "programado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
@@ -479,7 +479,7 @@
         "70cc8e2075"
       ],
       "carpeta": "22_evolucion-analiticas",
-      "estado": "aprobado",
+      "estado": "programado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
@@ -687,7 +687,7 @@
         "ae5e490f62"
       ],
       "carpeta": "44_calorias-no-cuentan-igual",
-      "estado": "programado",
+      "estado": "aprobado",
       "nota": "Mismo tema con otra fuente: 1cc175011c solo enlaza a la app, sin contenido.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
@@ -705,7 +705,7 @@
         "26c36e82df"
       ],
       "carpeta": "45_cuantas-comidas-al-dia",
-      "estado": "programado",
+      "estado": "aprobado",
       "nota": "Sustituye a «Índice de saciedad»: su fuente (0f6cc2c1e0) solo enlaza a la app, sin contenido. Mismo eje de saciedad.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
@@ -723,7 +723,7 @@
         "ig:6ad880a1785291f70efedaa0"
       ],
       "carpeta": "31_smoothie-con-toppings",
-      "estado": "programado",
+      "estado": "aprobado",
       "nota": "Desplazada del 02-ene al 06-feb para dejar el 02-ene a la 22 (cambio pedido el 04-nov).",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
@@ -741,7 +741,7 @@
         "56b69e54eb"
       ],
       "carpeta": "46_platano-33-personas",
-      "estado": "programado",
+      "estado": "aprobado",
       "nota": "Comparativa: usar las curvas de la newsletter; si no son legibles, dejar en revisar.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
@@ -759,7 +759,7 @@
         "5e2a9f219e"
       ],
       "carpeta": "47_glucoscore-bajo",
-      "estado": "programado",
+      "estado": "aprobado",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
@@ -776,7 +776,7 @@
         "79d7ca2085"
       ],
       "carpeta": "48_comer-fuera",
-      "estado": "programado",
+      "estado": "aprobado",
       "nota": "Sin nombres de amigos ni restaurantes; el caso se cuenta como de un Viber.",
       "aviso_thread": "1a250510cc7cafcf",
       "respuestas_procesadas": [
