@@ -1,7 +1,7 @@
 # R-261209-1
 
-- Duración: 59.3 s
-- Toma elegida: palabras 0–155 de 155 (parecido con el guion: 1.00)
+- Duración: 44.5 s
+- Toma elegida: palabras 0–118 de 118 (parecido con el guion: 1.00)
 
 ## Texto del post
 
