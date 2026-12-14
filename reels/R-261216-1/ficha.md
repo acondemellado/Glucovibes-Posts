@@ -12,7 +12,7 @@
 🔴 Tortitas de arroz solas, de las que nos venden como saludables: +69 mg/dl.
 🟢 Menos tortitas y un poquito de chocolate negro de alta pureza: +20 mg/dl.
 
-¿Con cuál te quedas a partir de ahora?
+💬 ¿Quieres las cantidades exactas de cada picoteo y por qué cambia tanto la curva? Comenta TORTITA y te lo mandamos por privado.
 
 Curvas reales de un Viber. La respuesta varía entre personas.
 
