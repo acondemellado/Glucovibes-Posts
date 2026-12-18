@@ -13,3 +13,5 @@ Lo imprescindible:
 7. **Aprobación.** Nada se programa sin el OK de Beto por email.
 
 Los reels terminados se suben a `reels/<id>/` en este repo para que Buffer pueda leerlos.
+
+**Stories.** Desde el 18/12/2026 las genera y publica el Motor (tarea en la nube, cada mañana) con `tools/story.py`, la mañana siguiente a cada carrusel o reel publicado: `<carpeta>/story.mp4` o `reels/<id>/story.mp4`. No las publiques desde aquí salvo que Beto lo pida; si cambias el formato, cambia `tools/story.py`.
