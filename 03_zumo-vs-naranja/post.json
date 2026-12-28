@@ -88,8 +88,8 @@
     }
   ],
   "instagram": {
-    "caption": "Zumo de naranja «natural» vs. naranja entera. ¿Misma cosa? Tu glucosa dice que no 🍊\n\n📈 Zumo: +57 mg/dl, subida rápida y bajón por debajo del punto de partida.\n🟢 Naranja entera: +28 mg/dl, curva suave y sin caídas.\n\nLa diferencia: la fibra (que se queda en el exprimidor), la velocidad (un vaso se bebe en segundos) y la saciedad (masticar sacia).\n\nNo se trata de demonizar el zumo, sino de saber que la forma de consumir un alimento también importa.\n\n💾 Guárdalo para tu próximo desayuno.",
-    "hashtags": "#glucosa #fruta #zumodenaranja #fibra #saludmetabolica #nutriciondeprecision #glucovibes #desayunosaludable #nutricion"
+    "caption": "🍊 Zumo «natural»: +57 mg/dl. Naranja entera: +28.\n\nMisma fruta, dos curvas reales:\n📈 Zumo: subida rápida y bajón por debajo del punto de partida.\n🟢 Naranja entera: curva suave y sin caídas.\n\n¿Por qué? La fibra se queda en el exprimidor, un vaso se bebe en segundos y masticar sacia más.\n\nNo se trata de demonizar el zumo, sino de saber que la forma de tomar un alimento también importa. 💡 Si te apetece naranja, mejor entera.\n\nCurvas reales. La respuesta varía entre personas.\n\n📌 Guárdalo para tu próximo desayuno. Y envíaselo a quien empieza el día con un zumo «porque es sano».",
+    "hashtags": "#comoafecta #glucosa #zumo #fruta #saludmetabolica #glucovibes"
   },
   "linkedin": {
     "texto": "Mismo alimento, distinta respuesta metabólica.\n\nUn vaso de zumo de naranja y una naranja entera parecen equivalentes. Las curvas de glucosa dicen lo contrario:\n• Zumo: +57 mg/dl, con un descenso posterior por debajo del nivel basal.\n• Naranja entera: +28 mg/dl, con una curva suave y sostenida.\n• GlucoScore estimado: 5/10 frente a 7/10.\n\n¿Por qué? Al exprimir, la mayor parte de la fibra se queda fuera; un vaso concentra el azúcar de 2-3 piezas y se consume en segundos, sin la saciedad que aporta masticar.\n\nEs un ejemplo sencillo de algo que vemos a diario en Glucovibes: no solo importa qué comes, sino cómo lo comes. Y la respuesta varía entre personas, por eso medir marca la diferencia.\n\n¿Sigues tomando zumo en el desayuno?",
@@ -97,7 +97,11 @@
   },
   "buffer": {
     "instagram_post_id": "6ad88a55d109f3f66b8ac685",
-    "canal": "glucovibes (instagram)"
+    "canal": "glucovibes (instagram)",
+    "repeticion": {
+      "instagram_post_id": "6b32a7a69efd29bb472c1bb6",
+      "fecha": "2027-01-12 (martes) 19:30"
+    }
   },
   "story": {
     "buffer_id": "6af4315fdad19848c69b6309",
