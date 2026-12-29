@@ -14,38 +14,44 @@ Instagram (y LinkedIn cuando esté conectado). 3 por semana: martes (comparativa
 | 2026-11-05 | jueves | 2 | ¿Saltarte el desayuno baja tu glucosa? Depende | publicado |
 | 2026-11-07 | sábado | 6 | Así nació Glucovibes: hacemos visible lo invisible | publicado |
 | 2026-11-10 | martes | 1 | Zumo de naranja vs. naranja entera | publicado |
-| 2026-11-12 | jueves | 4 | ¿Tu cuerpo envejece más rápido o más lento que tú? Edad biológica | revisar |
-| 2026-11-14 | sábado | 5 | Receta: bocados de pollo con ensalada de pasta de lenteja y salsa de yogur | revisar |
-| 2026-11-17 | martes | 1 | Mismo buffet, dos glucosas: el orden importa | revisar |
-| 2026-11-19 | jueves | 4 | ¿Con cuánta energía te has levantado hoy? Readiness | revisar |
 | 2026-11-21 | sábado | 1 | Cómo afecta: misma cena a las 20:30 vs a las 23:00 | publicado |
+| 2026-11-24 | martes | 1 | Mismo buffet, dos glucosas: el orden importa | publicado |
 | 2026-11-24 | martes | 1 | Cómo afecta: salsa de tomate casera vs industrial (130 vs 154 mg/dl) | revisar |
 | 2026-11-26 | jueves | 3 | Microbiota: síntomas que damos por normales y cómo se come para cuidarla | publicado |
+| 2026-11-28 | sábado | 5 | Receta: bocados de pollo con ensalada de pasta de lenteja y salsa de yogur | publicado |
 | 2026-11-28 | sábado | 5 | El mismo plato no vale para un día de sofá que para uno de bici | revisar |
+| 2026-12-01 | martes | 4 | ¿Tu cuerpo envejece más rápido o más lento que tú? Edad biológica | publicado |
 | 2026-12-01 | martes | 2 | Entrenas, llegas con hambre… y el pico llega igual | revisar |
+| 2026-12-02 | miércoles | reel | Reel: ¿Importa cuándo pasear para estabilizar tu glucosa? | publicado |
+| 2026-12-03 | jueves | 4 | ¿Con cuánta energía te has levantado hoy? Readiness | publicado |
 | 2026-12-03 | jueves | 3 | ¿De dónde viene la glucosa? Empieza en las plantas | revisar |
 | 2026-12-05 | sábado | 6 | Tu salud no es una foto: es una película | revisar |
+| 2026-12-05 | sábado | reel | Reel: ¿Entrenar en ayunas para quemar más grasa? | publicado |
 | 2026-12-08 | martes | 1 | Cómo afecta: magdalena industrial vs casera (152 vs 129 mg/dl) | publicado |
 | 2026-12-10 | jueves | 3 | La energía lo es todo: de dónde sale y en qué la gastas | publicado |
 | 2026-12-12 | sábado | 1 | Cómo afecta: bowl de yogur con muesli azucarado vs chocolate negro y frutos secos | publicado |
-| 2026-12-15 | martes | 1 | Cómo afecta: manzana sola vs manzana + 25 g de nueces | programado |
-| 2026-12-17 | jueves | 3 | La fibra, tu gran aliada: cómo llegar a 25 g al día | programado |
-| 2026-12-19 | sábado | 5 | Receta: Turrón Glucovibes de almendra y pistacho | programado |
-| 2026-12-22 | martes | 1 | Cómo afecta: mismo desayuno tras dormir mal vs dormir bien | programado |
-| 2026-12-24 | jueves | 3 | Mismo dulce, distinto momento: palmera en el sofá vs tras la bici | programado |
-| 2026-12-26 | sábado | 6 | Tu salud es un coche: los pilares de un estilo de vida saludable | programado |
+| 2026-12-15 | martes | 1 | Cómo afecta: manzana sola vs manzana + 25 g de nueces | publicado |
+| 2026-12-16 | miércoles | reel | Reel: ¿Las tortitas de arroz son un snack ligero? | publicado |
+| 2026-12-17 | jueves | 3 | La fibra, tu gran aliada: cómo llegar a 25 g al día | publicado |
+| 2026-12-19 | sábado | 5 | Receta: Turrón Glucovibes de almendra y pistacho | publicado |
+| 2026-12-22 | martes | 1 | Cómo afecta: mismo desayuno tras dormir mal vs dormir bien | publicado |
+| 2026-12-23 | miércoles | reel | Reel: ¿Saltarte el desayuno baja tu glucosa? | publicado |
+| 2026-12-24 | jueves | 3 | Mismo dulce, distinto momento: palmera en el sofá vs tras la bici | publicado |
+| 2026-12-26 | sábado | 6 | Tu salud es un coche: los pilares de un estilo de vida saludable | publicado |
 | 2026-12-29 | martes | 1 | Cómo afecta: puré instantáneo vs puré casero | revisar |
+| 2026-12-30 | miércoles | reel | Reel: ¿Desayunas y a media mañana ya tienes hambre? | revisar |
 | 2026-12-31 | jueves | 6 | Feliz 2027: pon vida a tus años | programado |
 | 2027-01-02 | sábado | 4 | Tus analíticas, mejor cada vez: mira tu evolución | programado |
 | 2027-01-05 | martes | 2 | Pedalear en ayunas: la glucosa de una Viber bajó a 55 (y cómo evitar el bajón) | revisar |
 | 2027-01-07 | jueves | 4 | Tu indicador de salud metabólica: un predictor, no una nota | revisar |
 | 2027-01-09 | sábado | 6 | Toda tu salud en una sola pantalla | revisar |
 | 2027-01-12 | martes | 1 | Un paseo después de comer: cuanto antes, mejor | revisar |
+| 2027-01-12 | martes | 1 | Repetición: Zumo de naranja vs. naranja entera | programado |
 | 2027-01-14 | jueves | 3 | Almidón resistente: quinoa recién hecha vs enfriada | revisar |
 | 2027-01-16 | sábado | 6 | Predecir tu curva de glucosa sin sensor: novedad de la app | aprobado |
 | 2027-01-19 | martes | 2 | ¿Un minuto de escaleras baja tu glucosa un 42 %? No en tu cena | aprobado |
 | 2027-01-21 | jueves | 3 | Los carbohidratos: ni buenos ni malos, depende de cuáles y cuándo | revisar |
-| 2027-01-23 | sábado | 5 | Cómo afecta: 4 tortitas de arroz vs 2 tortitas con chocolate negro (+69 vs +20 mg/dl) | aprobado |
+| 2027-01-23 | sábado | 5 | Cómo afecta: 4 tortitas de arroz vs 2 tortitas con chocolate negro (+69 vs +20 mg/dl) | descartado |
 | 2027-01-26 | martes | 2 | ¿Hambre 90 minutos después de comer? Hipoglucemia reactiva | aprobado |
 | 2027-01-28 | jueves | 3 | Estrés y glucosa: qué pasa dentro cuando te tensas | aprobado |
 | 2027-01-30 | sábado | 6 | Los 10 mandamientos de Glucovibes para cuidar tu glucosa | aprobado |

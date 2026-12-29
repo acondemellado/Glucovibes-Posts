@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-29",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -107,74 +107,6 @@
       "nota": "Movida en Buffer desde el 03/11 al 10/11 19:26."
     },
     {
-      "fecha": "2026-11-12",
-      "dia": "jueves",
-      "hora": "19:30",
-      "pilar": 4,
-      "tema": "¿Tu cuerpo envejece más rápido o más lento que tú? Edad biológica",
-      "fuentes": [
-        "0e31ddea65"
-      ],
-      "carpeta": "09_edad-biologica",
-      "estado": "revisar",
-      "aviso_thread": "1a177191b8dc8036",
-      "respuestas_procesadas": [
-        "1a1a5c69a2c13ae2"
-      ],
-      "nota_buffer_2026-11-22": "En Buffer está PROGRAMADA a mano (sin OK por email) para Tuesday 01/12 19:30 +0100 Madrid, no en la fecha del calendario. Sigue en 'revisar' hasta que Alberto confirme la reorganización."
-    },
-    {
-      "fecha": "2026-11-14",
-      "dia": "sábado",
-      "hora": "19:30",
-      "pilar": 5,
-      "tema": "Receta: bocados de pollo con ensalada de pasta de lenteja y salsa de yogur",
-      "fuentes": [
-        "adc44e1e32"
-      ],
-      "carpeta": "10_receta-bocados-pollo",
-      "estado": "revisar",
-      "aviso_thread": "1a177191b8dc8036",
-      "respuestas_procesadas": [
-        "1a1a5c69a2c13ae2"
-      ],
-      "nota_buffer_2026-11-22": "En Buffer está PROGRAMADA a mano (sin OK por email) para Saturday 28/11 19:30 +0100 Madrid, no en la fecha del calendario. Sigue en 'revisar' hasta que Alberto confirme la reorganización."
-    },
-    {
-      "fecha": "2026-11-17",
-      "dia": "martes",
-      "hora": "19:30",
-      "pilar": 1,
-      "tema": "Mismo buffet, dos glucosas: el orden importa",
-      "fuentes": [
-        "669169f739"
-      ],
-      "carpeta": "11_buffet-actividad",
-      "estado": "revisar",
-      "aviso_thread": "1a177191b8dc8036",
-      "respuestas_procesadas": [
-        "1a1a5c69a2c13ae2"
-      ],
-      "nota_buffer_2026-11-22": "En Buffer está PROGRAMADA a mano (sin OK por email) para Tuesday 24/11 19:30 +0100 Madrid, no en la fecha del calendario. Sigue en 'revisar' hasta que Alberto confirme la reorganización."
-    },
-    {
-      "fecha": "2026-11-19",
-      "dia": "jueves",
-      "hora": "19:30",
-      "pilar": 4,
-      "tema": "¿Con cuánta energía te has levantado hoy? Readiness",
-      "fuentes": [
-        "6798bab68a"
-      ],
-      "carpeta": "12_readiness",
-      "estado": "revisar",
-      "aviso_thread": "1a177191b8dc8036",
-      "respuestas_procesadas": [
-        "1a1a5c69a2c13ae2"
-      ],
-      "nota_buffer_2026-11-22": "En Buffer está PROGRAMADA a mano (sin OK por email) para Thursday 03/12 19:30 +0100 Madrid, no en la fecha del calendario. Sigue en 'revisar' hasta que Alberto confirme la reorganización."
-    },
-    {
       "fecha": "2026-11-21",
       "dia": "sábado",
       "hora": "19:30",
@@ -196,13 +128,30 @@
       "dia": "martes",
       "hora": "19:30",
       "pilar": 1,
+      "tema": "Mismo buffet, dos glucosas: el orden importa",
+      "fuentes": [
+        "669169f739"
+      ],
+      "carpeta": "11_buffet-actividad",
+      "estado": "publicado",
+      "aviso_thread": "1a177191b8dc8036",
+      "respuestas_procesadas": [
+        "1a1a5c69a2c13ae2"
+      ],
+      "nota": "Prevista el 17/11; publicada el 24/11."
+    },
+    {
+      "fecha": "2026-11-24",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
       "tema": "Cómo afecta: salsa de tomate casera vs industrial (130 vs 154 mg/dl)",
       "fuentes": [
         "ig:6ad880a2785291f70efedb09"
       ],
       "carpeta": null,
       "estado": "revisar",
-      "nota": "Sin generar: el reel (fuente ig:) solo se lee desde Buffer y el conector estaba desconectado el 2026-11-02. Hacerla al reconectar.",
+      "nota": "Sin generar: el reel (fuente ig:) solo se lee desde Buffer y el conector estaba desconectado el 2026-11-02. Hacerla al reconectar. No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla.",
       "aviso_thread": "1a19b27c34f6c171"
     },
     {
@@ -216,8 +165,24 @@
       ],
       "carpeta": "29_microbiota",
       "estado": "publicado",
-      "nota": "Adelantada para acompanar a la newsletter de microbiota del domingo 29-nov. Recortes de la infografia de Alberto; sin mencionar a GUTS Biotech.",
-      "nota_buffer_2026-11-22": "En Buffer está PROGRAMADA a mano (sin OK por email) para Thursday 26/11 19:30 +0100 Madrid, no en la fecha del calendario. Sigue en 'revisar' hasta que Alberto confirme la reorganización."
+      "nota": "Adelantada para acompanar a la newsletter de microbiota del domingo 29-nov. Recortes de la infografia de Alberto; sin mencionar a GUTS Biotech."
+    },
+    {
+      "fecha": "2026-11-28",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 5,
+      "tema": "Receta: bocados de pollo con ensalada de pasta de lenteja y salsa de yogur",
+      "fuentes": [
+        "adc44e1e32"
+      ],
+      "carpeta": "10_receta-bocados-pollo",
+      "estado": "publicado",
+      "aviso_thread": "1a177191b8dc8036",
+      "respuestas_procesadas": [
+        "1a1a5c69a2c13ae2"
+      ],
+      "nota": "Prevista el 14/11; publicada el 28/11."
     },
     {
       "fecha": "2026-11-28",
@@ -231,7 +196,25 @@
       ],
       "carpeta": "15_plato-segun-actividad",
       "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171"
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
+    },
+    {
+      "fecha": "2026-12-01",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 4,
+      "tema": "¿Tu cuerpo envejece más rápido o más lento que tú? Edad biológica",
+      "fuentes": [
+        "0e31ddea65"
+      ],
+      "carpeta": "09_edad-biologica",
+      "estado": "publicado",
+      "aviso_thread": "1a177191b8dc8036",
+      "respuestas_procesadas": [
+        "1a1a5c69a2c13ae2"
+      ],
+      "nota": "Prevista el 12/11; publicada el 01/12."
     },
     {
       "fecha": "2026-12-01",
@@ -244,7 +227,37 @@
       ],
       "carpeta": "16_hambre-tras-entrenar",
       "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171"
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
+    },
+    {
+      "fecha": "2026-12-02",
+      "dia": "miércoles",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Importa cuándo pasear para estabilizar tu glucosa?",
+      "fuentes": [],
+      "carpeta": "reels/R-261202-1",
+      "buffer_id": "6b0dbe2a2d23d9dedf5f55fb",
+      "estado": "publicado"
+    },
+    {
+      "fecha": "2026-12-03",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 4,
+      "tema": "¿Con cuánta energía te has levantado hoy? Readiness",
+      "fuentes": [
+        "6798bab68a"
+      ],
+      "carpeta": "12_readiness",
+      "estado": "publicado",
+      "aviso_thread": "1a177191b8dc8036",
+      "respuestas_procesadas": [
+        "1a1a5c69a2c13ae2"
+      ],
+      "nota": "Prevista el 19/11; publicada el 03/12."
     },
     {
       "fecha": "2026-12-03",
@@ -257,7 +270,7 @@
       ],
       "carpeta": "17_origen-glucosa",
       "estado": "revisar",
-      "nota": "Sustituye a «Proteína: los ladrillos de tu cuerpo»: sus fuentes (b29db17ed2, 208b423f92, 6506dac3ab) son plantillas vacías.",
+      "nota": "Sustituye a «Proteína: los ladrillos de tu cuerpo»: sus fuentes (b29db17ed2, 208b423f92, 6506dac3ab) son plantillas vacías. No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla.",
       "aviso_thread": "1a19b27c34f6c171"
     },
     {
@@ -271,7 +284,20 @@
       ],
       "carpeta": "18_salud-foto-pelicula",
       "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171"
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
+    },
+    {
+      "fecha": "2026-12-05",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Entrenar en ayunas para quemar más grasa?",
+      "fuentes": [],
+      "carpeta": "reels/R-261206-1",
+      "buffer_id": "6b05829ff6a22c1e50ec8eda",
+      "estado": "publicado"
     },
     {
       "fecha": "2026-12-08",
@@ -287,8 +313,7 @@
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Comprobado el 2026-11-27: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
     },
     {
       "fecha": "2026-12-10",
@@ -305,8 +330,7 @@
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Comprobado el 2026-11-27: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
     },
     {
       "fecha": "2026-12-12",
@@ -322,8 +346,7 @@
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Comprobado el 2026-12-07: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
     },
     {
       "fecha": "2026-12-15",
@@ -335,12 +358,23 @@
         "ig:6ad880a1785291f70efedaa8"
       ],
       "carpeta": "26_manzana-con-nueces",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Comprobado el 2026-12-07: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "dia": "miércoles",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Las tortitas de arroz son un snack ligero?",
+      "fuentes": [],
+      "carpeta": "reels/R-261216-1",
+      "buffer_id": "6b199b27c9f68c148dde8fca",
+      "estado": "publicado"
     },
     {
       "fecha": "2026-12-17",
@@ -352,13 +386,12 @@
         "ig:6ad880a1785291f70efedaa4"
       ],
       "carpeta": "27_fibra-25-gramos",
-      "estado": "programado",
+      "estado": "publicado",
       "nota": "La newsletter fd64c991d9 (fibra) es una plantilla vacía; fuente real: carrusel de Instagram.",
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Comprobado el 2026-12-07: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
     },
     {
       "fecha": "2026-12-19",
@@ -371,14 +404,13 @@
         "blog:recetas-dulces-navidenas"
       ],
       "carpeta": "19_turron-navidad",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
         "1a1a5d0b06c5c0c8",
         "1a1ea3f65e282543"
-      ],
-      "nota_buffer": "Comprobado el 2026-12-07: vuelve a estar programada en Buffer para su fecha a las 19:30 (+01:00) Madrid (reprogramada a mano por Alberto)."
+      ]
     },
     {
       "fecha": "2026-12-22",
@@ -390,12 +422,23 @@
         "ig:6ad880a1785291f70efeda9c"
       ],
       "carpeta": "28_dormir-mal-vs-bien",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1bf38c6a0b7ee5",
       "respuestas_procesadas": [
         "1a1bf5c571fff432"
-      ],
-      "nota_buffer": "Programada por el agente el 2026-11-30 para el 22-dic 19:30 (+01:00), pero Alberto la devolvió a borrador en Buffer el 2026-11-30 a las 20:03 Madrid. No se reprograma hasta que lo confirme."
+      ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "dia": "miércoles",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Saltarte el desayuno baja tu glucosa?",
+      "fuentes": [],
+      "carpeta": "reels/R-261209-1",
+      "buffer_id": "6b0f0f2f2ede42a85ac9bc64",
+      "estado": "publicado"
     },
     {
       "fecha": "2026-12-24",
@@ -408,14 +451,13 @@
         "bbd61678c8"
       ],
       "carpeta": "20_dulce-tras-moverte",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
         "1a1a5d0b06c5c0c8",
         "1a1ea3f65e282543"
-      ],
-      "nota_buffer": "Programada por el agente el 2026-11-21 para el 24-dic 19:30 (+01:00), pero Alberto la devolvió a borrador en Buffer el 2026-11-21 a las 20:03 Madrid. No se reprograma hasta que lo confirme."
+      ]
     },
     {
       "fecha": "2026-12-26",
@@ -427,15 +469,13 @@
         "9a1d4e1258"
       ],
       "carpeta": "21_pilares-estilo-vida",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
         "1a1a5d0b06c5c0c8",
         "1a1ea3f65e282543"
-      ],
-      "nota_buffer": "Aprobada; sin programar por el límite de 10 programadas del plan gratuito de Buffer (10/10 el 2026-11-10).",
-      "nota_buffer_2026-11-22": "Había hueco (8/10 programadas), pero no se programa: Alberto está reorganizando Buffer a mano (devolvió a borrador la 20 y programó 09-12 y 29 en otras fechas). Esperar confirmación."
+      ]
     },
     {
       "fecha": "2026-12-29",
@@ -448,7 +488,20 @@
       ],
       "carpeta": "30_pure-instantaneo-vs-casero",
       "estado": "revisar",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+    },
+    {
+      "fecha": "2026-12-30",
+      "dia": "miércoles",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Desayunas y a media mañana ya tienes hambre?",
+      "fuentes": [],
+      "carpeta": "reels/R-261230-1",
+      "estado": "revisar",
+      "nota": "Montado; pendiente del OK de Beto. Todavía no está en Buffer."
     },
     {
       "fecha": "2026-12-31",
@@ -465,9 +518,7 @@
         "1a1a5d0b06c5c0c8",
         "1a1ea3f65e282543"
       ],
-      "nota": "Pieza especial de Año Nuevo pedida el 04-nov; sustituye a la 22 en el 31-dic.",
-      "nota_buffer": "Aprobada (OK del 17-nov); sin programar por el límite de 10 programadas del plan gratuito de Buffer (11 programadas el 2026-11-18).",
-      "nota_buffer_2026-11-22": "Había hueco (8/10 programadas), pero no se programa: Alberto está reorganizando Buffer a mano (devolvió a borrador la 20 y programó 09-12 y 29 en otras fechas). Esperar confirmación."
+      "nota": "Pieza especial de Año Nuevo pedida el 04-nov; sustituye a la 22 en el 31-dic."
     },
     {
       "fecha": "2027-01-02",
@@ -486,9 +537,7 @@
         "1a1a5d0b06c5c0c8",
         "1a1ea3f65e282543"
       ],
-      "nota": "Movida del 31-dic al 02-ene y texto adaptado a «empieza el año con una analítica» (respuesta del 04-nov). Vuelve a revisión.",
-      "nota_buffer": "Aprobada (OK del 17-nov); sin programar por el límite de 10 programadas del plan gratuito de Buffer (11 programadas el 2026-11-18).",
-      "nota_buffer_2026-11-22": "Había hueco (8/10 programadas), pero no se programa: Alberto está reorganizando Buffer a mano (devolvió a borrador la 20 y programó 09-12 y 29 en otras fechas). Esperar confirmación."
+      "nota": "Movida del 31-dic al 02-ene y texto adaptado a «empieza el año con una analítica» (respuesta del 04-nov). Vuelve a revisión."
     },
     {
       "fecha": "2027-01-05",
@@ -501,7 +550,8 @@
       ],
       "carpeta": "32_pedalear-en-ayunas",
       "estado": "revisar",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-07",
@@ -514,7 +564,8 @@
       ],
       "carpeta": "33_indicador-salud-metabolica",
       "estado": "revisar",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-09",
@@ -527,7 +578,8 @@
       ],
       "carpeta": "34_salud-en-una-pantalla",
       "estado": "revisar",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-12",
@@ -541,7 +593,22 @@
       "carpeta": "35_paseo-despues-de-comer",
       "estado": "revisar",
       "nota": "Lleva curva de un Viber en la newsletter: usar esa imagen como impacto.",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+    },
+    {
+      "fecha": "2027-01-12",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Repetición: Zumo de naranja vs. naranja entera",
+      "fuentes": [
+        "ig:6ad880a1785291f70efedae1"
+      ],
+      "carpeta": "03_zumo-vs-naranja",
+      "buffer_id": "6b32a7a69efd29bb472c1bb6",
+      "estado": "programado",
+      "nota": "Repetición con texto retocado (OK de Beto del 28/12/2026)."
     },
     {
       "fecha": "2027-01-14",
@@ -555,7 +622,8 @@
       "carpeta": "37_quinoa-recien-hecha-vs-enfriada",
       "estado": "revisar",
       "nota": "Comparativa: necesita las curvas reales (imágenes de la newsletter o vídeo); si no aparecen, dejar en revisar.",
-      "aviso_thread": "1a20748fc52e7602"
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-16",
@@ -573,7 +641,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-03 a las 09:03 para el 16-ene 19:30 (+01:00), pero el 2026-12-03 a las 18:22 Madrid ya estaba otra vez en borrador en Buffer (no lo hizo el agente). No se reprograma hasta que Alberto lo confirme."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-19",
@@ -590,7 +658,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer_2026-12-04": "Había hueco (8/10 programadas), pero no se programa: Alberto devolvió a borrador a mano la 28 (01-dic) y la 38 (03-dic) tras programarlas el agente. Esperar a que confirme por email."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-21",
@@ -616,13 +684,12 @@
         "3703782046"
       ],
       "carpeta": "40_tortitas-vs-chocolate",
-      "estado": "aprobado",
-      "nota": "Sustituye a «Qué comer antes de entrenar»: su fuente (3ed0f05e83) solo enlaza a la app, sin contenido.",
+      "estado": "descartado",
+      "nota": "Sustituye a «Qué comer antes de entrenar»: su fuente (3ed0f05e83) solo enlaza a la app, sin contenido. Borrada de Buffer el 15/12/2026: repetía el reel de tortitas del 16/12.",
       "aviso_thread": "1a22c3e9a02877ab",
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
-      ],
-      "nota_buffer_2026-12-04": "Había hueco (8/10 programadas), pero no se programa: Alberto devolvió a borrador a mano la 28 (01-dic) y la 38 (03-dic) tras programarlas el agente. Esperar a que confirme por email."
+      ]
     },
     {
       "fecha": "2027-01-26",
@@ -640,7 +707,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer_2026-12-04": "Había hueco (8/10 programadas), pero no se programa: Alberto devolvió a borrador a mano la 28 (01-dic) y la 38 (03-dic) tras programarlas el agente. Esperar a que confirme por email."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-28",
@@ -658,7 +725,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer_2026-12-04": "Había hueco (8/10 programadas), pero no se programa: Alberto devolvió a borrador a mano la 28 (01-dic) y la 38 (03-dic) tras programarlas el agente. Esperar a que confirme por email."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-01-30",
@@ -675,7 +742,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer_2026-12-04": "Había hueco (8/10 programadas), pero no se programa: Alberto devolvió a borrador a mano la 28 (01-dic) y la 38 (03-dic) tras programarlas el agente. Esperar a que confirme por email."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-02",
@@ -693,7 +760,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-04",
@@ -711,7 +778,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-06",
@@ -729,7 +796,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-07 a las 18:09 para su fecha a las 19:30 (+01:00) Madrid (OK del 07-dic)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-09",
@@ -747,7 +814,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-09 19:30 (+01:00) al quedar hueco (7/10 programadas)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-11",
@@ -764,7 +831,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-11 19:30 (+01:00) al quedar hueco (7/10 programadas)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-13",
@@ -782,7 +849,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "Programada por el agente el 2026-12-08 para el 2027-02-13 19:30 (+01:00) al quedar hueco (7/10 programadas)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
     },
     {
       "fecha": "2027-02-16",
