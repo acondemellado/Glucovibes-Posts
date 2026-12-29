@@ -1,24 +1,24 @@
 # R-261230-1
 
-- Duración: 41.4 s
-- Toma elegida: palabras 0–99 de 99 (parecido con el guion: 0.97)
+- Duración: 22.2 s
+- Toma elegida: palabras 0–53 de 53 (parecido con el guion: 1.00)
 
 ## Texto del post
 
 🍓 ¿Desayunas y a media mañana ya tienes hambre?
 
-El tipo de desayuno que tomas por la mañana condiciona la saciedad que tienes horas después.
+Dos desayunos con el mismo pan integral tostado y café: uno dulce y otro salado. Fíjate en las curvas: ¿adivinas cuál es cuál?
 
-Los desayunos más equilibrados, con hidratos complejos, proteína y grasa, sacian más que los que son sobre todo hidratos. Lo ves en estas dos curvas reales, con el mismo pan integral tostado y café:
-🔴 Con mermelada de fresa: +52 mg/dl.
-🟢 Con aguacate y jamón serrano: +31 mg/dl.
+💬 Comenta DESAYUNO y te mando tres desayunos que suelen dar una curva más estable.
 
-💡 La segunda opción es mucho más equilibrada, y por eso la glucosa también se mantiene más estable.
+📩 Compártelo con quien a media mañana ya está picando.
 
-💬 Comenta DESAYUNO y te mando tres desayunos que no te dejan con hambre a media mañana.
+👇 La respuesta:
+🔴 A, con mermelada de fresa: +52 mg/dl, y hora y media después baja por debajo de donde empezó.
+🟢 B, con aguacate y jamón serrano: +31 mg/dl, y baja despacio.
+
+💡 Un pico rápido pide mucha insulina de golpe y la glucosa se pasa de frenada: ese bajón es el que suele traer el hambre y las ganas de picar. La grasa y la proteína hacen que el pan llegue más despacio a la sangre. En un estudio con 1.070 personas, quienes tenían los mayores bajones tras comer tenían más hambre y volvían a comer antes.
 
 Curvas reales. La respuesta varía entre personas.
-
-📩 Envíaselo a quien a las 11 ya está picando.
 
 #glucosa #desayuno #hambre #saciedad #saludmetabolica #nutriciondeprecision #glucovibes
