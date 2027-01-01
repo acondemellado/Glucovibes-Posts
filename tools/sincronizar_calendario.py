@@ -103,6 +103,11 @@ def main():
             avisos.append(f"{local(b['dueAt']).date()} {b['carpeta']}: está en Buffer ({b['status']}, {pid}) y no en el calendario")
 
     pubs.sort(key=lambda p: (p['fecha'], p['hora']))
+    dias = {}
+    for p in pubs:
+        if p['fecha'] >= hoy and p['estado'] != 'descartado':
+            dias.setdefault(p['fecha'], []).append(p['tema'])
+    avisos += [f'{f}: coinciden {len(t)} piezas: ' + ' / '.join(t) for f, t in dias.items() if len(t) > 1]
     if cambios or cal != json.load(open(ruta, encoding='utf-8')):
         cal['actualizado'] = hoy
         open(ruta, 'w', encoding='utf-8').write(json.dumps(cal, ensure_ascii=False, indent=2) + '\n')

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2027-01-01",
   "franjas": {
     "martes": "pilar 1-2",
     "jueves": "pilar 3-4",
@@ -141,20 +141,6 @@
       "nota": "Prevista el 17/11; publicada el 24/11."
     },
     {
-      "fecha": "2026-11-24",
-      "dia": "martes",
-      "hora": "19:30",
-      "pilar": 1,
-      "tema": "Cómo afecta: salsa de tomate casera vs industrial (130 vs 154 mg/dl)",
-      "fuentes": [
-        "ig:6ad880a2785291f70efedb09"
-      ],
-      "carpeta": null,
-      "estado": "revisar",
-      "nota": "Sin generar: el reel (fuente ig:) solo se lee desde Buffer y el conector estaba desconectado el 2026-11-02. Hacerla al reconectar. No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla.",
-      "aviso_thread": "1a19b27c34f6c171"
-    },
-    {
       "fecha": "2026-11-26",
       "dia": "jueves",
       "hora": "19:30",
@@ -185,21 +171,6 @@
       "nota": "Prevista el 14/11; publicada el 28/11."
     },
     {
-      "fecha": "2026-11-28",
-      "dia": "sábado",
-      "hora": "19:30",
-      "pilar": 5,
-      "tema": "El mismo plato no vale para un día de sofá que para uno de bici",
-      "fuentes": [
-        "0ba580ee42",
-        "5cd3b3c282"
-      ],
-      "carpeta": "15_plato-segun-actividad",
-      "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171",
-      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
-    },
-    {
       "fecha": "2026-12-01",
       "dia": "martes",
       "hora": "19:30",
@@ -215,20 +186,6 @@
         "1a1a5c69a2c13ae2"
       ],
       "nota": "Prevista el 12/11; publicada el 01/12."
-    },
-    {
-      "fecha": "2026-12-01",
-      "dia": "martes",
-      "hora": "19:30",
-      "pilar": 2,
-      "tema": "Entrenas, llegas con hambre… y el pico llega igual",
-      "fuentes": [
-        "ddc78d5635"
-      ],
-      "carpeta": "16_hambre-tras-entrenar",
-      "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171",
-      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
     },
     {
       "fecha": "2026-12-02",
@@ -258,34 +215,6 @@
         "1a1a5c69a2c13ae2"
       ],
       "nota": "Prevista el 19/11; publicada el 03/12."
-    },
-    {
-      "fecha": "2026-12-03",
-      "dia": "jueves",
-      "hora": "19:30",
-      "pilar": 3,
-      "tema": "¿De dónde viene la glucosa? Empieza en las plantas",
-      "fuentes": [
-        "1f507fe9b8"
-      ],
-      "carpeta": "17_origen-glucosa",
-      "estado": "revisar",
-      "nota": "Sustituye a «Proteína: los ladrillos de tu cuerpo»: sus fuentes (b29db17ed2, 208b423f92, 6506dac3ab) son plantillas vacías. No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla.",
-      "aviso_thread": "1a19b27c34f6c171"
-    },
-    {
-      "fecha": "2026-12-05",
-      "dia": "sábado",
-      "hora": "19:30",
-      "pilar": 6,
-      "tema": "Tu salud no es una foto: es una película",
-      "fuentes": [
-        "f8067d7f6b"
-      ],
-      "carpeta": "18_salud-foto-pelicula",
-      "estado": "revisar",
-      "aviso_thread": "1a19b27c34f6c171",
-      "nota": "No se publicó en esta fecha ni tiene borrador en Buffer (comprobado el 2026-12-29); falta darle fecha nueva o descartarla."
     },
     {
       "fecha": "2026-12-05",
@@ -478,32 +407,6 @@
       ]
     },
     {
-      "fecha": "2026-12-29",
-      "dia": "martes",
-      "hora": "19:30",
-      "pilar": 1,
-      "tema": "Cómo afecta: puré instantáneo vs puré casero",
-      "fuentes": [
-        "ig:6ad880a1785291f70efedab2"
-      ],
-      "carpeta": "30_pure-instantaneo-vs-casero",
-      "estado": "revisar",
-      "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
-    },
-    {
-      "fecha": "2026-12-30",
-      "dia": "miércoles",
-      "hora": "19:30",
-      "pilar": null,
-      "formato": "reel",
-      "tema": "Reel: ¿Desayunas y a media mañana ya tienes hambre?",
-      "fuentes": [],
-      "carpeta": "reels/R-261230-1",
-      "estado": "revisar",
-      "nota": "Montado; pendiente del OK de Beto. Todavía no está en Buffer."
-    },
-    {
       "fecha": "2026-12-31",
       "dia": "jueves",
       "hora": "19:30",
@@ -511,7 +414,7 @@
       "tema": "Feliz 2027: pon vida a tus años",
       "fuentes": [],
       "carpeta": "36_feliz-2027",
-      "estado": "programado",
+      "estado": "publicado",
       "aviso_thread": "1a1a5bdcca1e5951",
       "respuestas_procesadas": [
         "1a1a5c4de56a2270",
@@ -551,7 +454,19 @@
       "carpeta": "32_pedalear-en-ayunas",
       "estado": "revisar",
       "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
+    },
+    {
+      "fecha": "2027-01-06",
+      "dia": "miércoles",
+      "hora": "19:30",
+      "pilar": null,
+      "formato": "reel",
+      "tema": "Reel: ¿Desayunas y a media mañana ya tienes hambre?",
+      "fuentes": [],
+      "carpeta": "reels/R-261230-1",
+      "estado": "revisar",
+      "nota": "Montado; pendiente del OK de Beto. Todavía no está en Buffer. Movida del 30/12 al 06/01 porque no llegó a publicarse (Beto, 01/01/2027)."
     },
     {
       "fecha": "2027-01-07",
@@ -565,7 +480,7 @@
       "carpeta": "33_indicador-salud-metabolica",
       "estado": "revisar",
       "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-09",
@@ -579,22 +494,7 @@
       "carpeta": "34_salud-en-una-pantalla",
       "estado": "revisar",
       "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
-    },
-    {
-      "fecha": "2027-01-12",
-      "dia": "martes",
-      "hora": "19:30",
-      "pilar": 1,
-      "tema": "Un paseo después de comer: cuanto antes, mejor",
-      "fuentes": [
-        "61c80a12c3"
-      ],
-      "carpeta": "35_paseo-despues-de-comer",
-      "estado": "revisar",
-      "nota": "Lleva curva de un Viber en la newsletter: usar esa imagen como impacto.",
-      "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-12",
@@ -623,7 +523,7 @@
       "estado": "revisar",
       "nota": "Comparativa: necesita las curvas reales (imágenes de la newsletter o vídeo); si no aparecen, dejar en revisar.",
       "aviso_thread": "1a20748fc52e7602",
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-16",
@@ -641,7 +541,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-19",
@@ -658,7 +558,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-21",
@@ -673,6 +573,21 @@
       "estado": "revisar",
       "aviso_thread": "1a19b27c34f6c171",
       "nota": "Desplazada del 26-nov al 21-ene para dejar sitio a la de microbiota (misma franja de jueves, pilar 3). No tenia borrador en Buffer."
+    },
+    {
+      "fecha": "2027-01-23",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 5,
+      "tema": "El mismo plato no vale para un día de sofá que para uno de bici",
+      "fuentes": [
+        "0ba580ee42",
+        "5cd3b3c282"
+      ],
+      "carpeta": "15_plato-segun-actividad",
+      "estado": "revisar",
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "Movida del 28/11 al 23/01 porque no llegó a publicarse (Beto, 01/01/2027)."
     },
     {
       "fecha": "2027-01-23",
@@ -707,7 +622,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-28",
@@ -725,7 +640,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-01-30",
@@ -742,7 +657,7 @@
       "respuestas_procesadas": [
         "1a22c42e74ed6c86"
       ],
-      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-02",
@@ -760,7 +675,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-04",
@@ -778,7 +693,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-06",
@@ -796,7 +711,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-09",
@@ -814,7 +729,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-11",
@@ -831,7 +746,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-13",
@@ -849,7 +764,7 @@
       "respuestas_procesadas": [
         "1a250a2e95765bfb"
       ],
-      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2026-12-29)."
+      "nota_buffer": "En borrador en Buffer con su fecha; no está programada (comprobado el 2027-01-01)."
     },
     {
       "fecha": "2027-02-16",
@@ -966,6 +881,92 @@
       "carpeta": null,
       "estado": "pendiente",
       "nota": "Guía guardable; distinta de la 14 (carbohidratos, 21-ene): centrarse en cómo elegir en la compra."
+    },
+    {
+      "fecha": "2027-03-09",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Cómo afecta: puré instantáneo vs puré casero",
+      "fuentes": [
+        "ig:6ad880a1785291f70efedab2"
+      ],
+      "carpeta": "30_pure-instantaneo-vs-casero",
+      "estado": "revisar",
+      "aviso_thread": "1a20748fc52e7602",
+      "nota": "Movida del 29/12 al 09/03 porque no llegó a publicarse (Beto, 01/01/2027).",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
+    },
+    {
+      "fecha": "2027-03-11",
+      "dia": "jueves",
+      "hora": "19:30",
+      "pilar": 3,
+      "tema": "¿De dónde viene la glucosa? Empieza en las plantas",
+      "fuentes": [
+        "1f507fe9b8"
+      ],
+      "carpeta": "17_origen-glucosa",
+      "estado": "revisar",
+      "nota": "Sustituye a «Proteína: los ladrillos de tu cuerpo»: sus fuentes (b29db17ed2, 208b423f92, 6506dac3ab) son plantillas vacías. Movida del 03/12 al 11/03 porque no llegó a publicarse (Beto, 01/01/2027).",
+      "aviso_thread": "1a19b27c34f6c171"
+    },
+    {
+      "fecha": "2027-03-13",
+      "dia": "sábado",
+      "hora": "19:30",
+      "pilar": 6,
+      "tema": "Tu salud no es una foto: es una película",
+      "fuentes": [
+        "f8067d7f6b"
+      ],
+      "carpeta": "18_salud-foto-pelicula",
+      "estado": "revisar",
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "Movida del 05/12 al 13/03 porque no llegó a publicarse (Beto, 01/01/2027)."
+    },
+    {
+      "fecha": "2027-03-16",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Un paseo después de comer: cuanto antes, mejor",
+      "fuentes": [
+        "61c80a12c3"
+      ],
+      "carpeta": "35_paseo-despues-de-comer",
+      "estado": "revisar",
+      "nota": "Lleva curva de un Viber en la newsletter: usar esa imagen como impacto. Movida del 12/01 al 16/03 para no coincidir con la repetición del zumo (Beto, 01/01/2027).",
+      "aviso_thread": "1a20748fc52e7602",
+      "nota_buffer": "En borrador en Buffer, sin fecha; no está programada (comprobado el 2027-01-01)."
+    },
+    {
+      "fecha": "2027-03-23",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 2,
+      "tema": "Entrenas, llegas con hambre… y el pico llega igual",
+      "fuentes": [
+        "ddc78d5635"
+      ],
+      "carpeta": "16_hambre-tras-entrenar",
+      "estado": "revisar",
+      "aviso_thread": "1a19b27c34f6c171",
+      "nota": "Movida del 01/12 al 23/03 porque no llegó a publicarse (Beto, 01/01/2027)."
+    },
+    {
+      "fecha": "2027-03-30",
+      "dia": "martes",
+      "hora": "19:30",
+      "pilar": 1,
+      "tema": "Cómo afecta: salsa de tomate casera vs industrial (130 vs 154 mg/dl)",
+      "fuentes": [
+        "ig:6ad880a2785291f70efedb09"
+      ],
+      "carpeta": null,
+      "estado": "revisar",
+      "nota": "Sin generar: el reel (fuente ig:) solo se lee desde Buffer y el conector estaba desconectado el 2026-11-02. Hacerla al reconectar. Movida del 24/11 al 30/03 porque no llegó a publicarse (Beto, 01/01/2027).",
+      "aviso_thread": "1a19b27c34f6c171"
     }
   ],
   "hora_publicacion": "19:30 (Europe/Madrid); Buffer indica que el mejor horario es 19:00-20:00"
